@@ -11,7 +11,8 @@ From the R command line:
 Here is an example of reading and plotting ISFS NetCDF data. This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_, and that there is one sub-directory there, called _noqc_instrument_.
 
     library(isfs)
-    # get some help
+    # display top help page. html pages are much better than plain text
+    options(help_type="html")
     ? isfs
     # search for your datasets
     ds = find_datasets("/mydata/VERTEX","netcdf")
