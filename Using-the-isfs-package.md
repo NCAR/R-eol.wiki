@@ -29,6 +29,9 @@ Here is an example of reading and plotting ISFS NetCDF data. This assumes you ha
     # compute TKE from specific heights on a specific station
     dpar(stns=0,hts=c(33,49))
     x = dat("TKE")
+    summary(x)
+    # exit R
+    q()
 
 The EOL R packages are frequently updated. To update these packages on your system from the command line:
 
