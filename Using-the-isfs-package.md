@@ -1,6 +1,6 @@
 Here is a basic example of how to install and use the **isfs** package on a Linux or Mac system.  
 
-First, install the **eolts**, **eolsonde** and **isfs** packages to R, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
+First, install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
 From the R command line:
 
