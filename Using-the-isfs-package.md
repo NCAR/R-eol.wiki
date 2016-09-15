@@ -20,7 +20,7 @@ Here is an example of reading and plotting ISFS NetCDF data. This assumes you ha
     options(time.zone="US/Eastern")
     # Set the start time, and length of time-series to read.
     dpar(start="2016 sep 15 00:00",lenday=7)
-    # fetch wind speed from all 3d sonic anemometers
+    # read wind speed from all 3D sonic anemometers
     x = dat("spd")
     plot(x)
     # compute TKE from specific height on a specific station
