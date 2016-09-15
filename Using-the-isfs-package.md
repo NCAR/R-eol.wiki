@@ -13,7 +13,7 @@ To use the package:
     ? isfs
     # search for your datasets
     ds = find_datasets("/mydata/VERTEX","netcdf")
-    # shown the dataset names
+    # show the dataset names
     names(ds)
     # select one
     dataset("noqc_instrument")
