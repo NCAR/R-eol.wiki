@@ -2,6 +2,8 @@ Here is a basic example of how to install and use the **isfs** package on a Linu
 
 First, install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
+On Linux systems, since the R packages are built from source, these software development packages must be installed first: **gcc-c++**, **fftw-devel** **netcdf-devel** **GeographicLib-devel** **udunits2-devel**.
+
 From the R command line:
 
     install.packages(c("eolts","eolsonde","isfs"),repos="https://www.eol.ucar.edu/software/R")
@@ -26,4 +28,10 @@ Here is an example of reading and plotting ISFS NetCDF data. This assumes you ha
     # compute TKE from specific height on a specific station
     dpar(stns=0,heights=33)
     x = dat("TKE")
+
+The EOL R packages are frequently updated. To update these packages on your system from the command line:
+
+    update.packages(repos="https://www.eol.ucar.edu/software/R")
+
+
 
