@@ -1,4 +1,4 @@
-Here is a basic example of how to install and use the **isfs** package on a Linux or Mac system.  This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_, and that there is one sub-directory there, called _noqc_instrument_.
+Here is a basic example of how to install and use the **isfs** package on a Linux or Mac system.  
 
 First, install the **eolts**, **eolsonde** and **isfs** packages to R, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
@@ -6,7 +6,7 @@ From the R command line:
 
     install.packages(c("eolts","eolsonde","isfs"),repos="https://www.eol.ucar.edu/software/R")
 
-To use the package:
+Here is an example of reading and plotting ISFS NetCDF data. This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_, and that there is one sub-directory there, called _noqc_instrument_.
 
     library(isfs)
     # get some help
