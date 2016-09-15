@@ -1,9 +1,24 @@
-Here is a basic example of how to install and use the **isfs** package.  This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_, and that there is one sub-directory there, called _instrument_.
+Here is a basic example of how to install and use the **isfs** package on a Linux or Mac system.  This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_, and that there is one sub-directory there, called _noqc_instrument_.
+
+First, install the **eolts**, **eolsonde** and **isfs** packages to R, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
+
+From the R command line:
 
     install.packages(c("eolts","eolsonde","isfs"),repos="https://www.eol.ucar.edu/software/R")
+
+To use the package:
+
     library(isfs)
-    find_datasets("/mydata/VERTEX","netcdf")
-    dataset("instrument")
+    # get some help
+    ? isfs
+    # search for your datasets
+    ds = find_datasets("/mydata/VERTEX","netcdf")
+    # shown the dataset names
+    names(ds)
+    # select one
+    dataset("noqc_instrument")
+    options(time.zone="US/Eastern")
+    # Set the start time, and length of time-series to read.
     dpar(start="2016 sep 15 00:00",lenday=7)
     # fetch wind speed from all 3d sonic anemometers
     x = dat("spd")
@@ -11,3 +26,4 @@ Here is a basic example of how to install and use the **isfs** package.  This as
     # compute TKE from specific height on a specific station
     dpar(stns=0,heights=33)
     x = dat("TKE")
+
