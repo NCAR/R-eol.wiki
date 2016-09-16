@@ -4,6 +4,8 @@ First, install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL
 
 On Linux systems, since the R packages are built from source, these software development packages must be present on your system: **gcc-c++**, **fftw-devel**, **netcdf-devel**, **GeographicLib-devel** and **udunits2-devel**.  On Debian systems, install **build-essential**.
 
+Binary packages are provided for Macs, which do not need compilation. Therefore no extra software, other than R, should be necessary on a Mac.
+
 From the R command line:
 
     install.packages(c("eolts","eolsonde","isfs"),repos="https://www.eol.ucar.edu/software/R")
