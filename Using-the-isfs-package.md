@@ -8,7 +8,9 @@ From the R command line:
 
     install.packages(c("eolts","eolsonde","isfs"),repos="https://www.eol.ucar.edu/software/R")
 
-Here is an example of reading and plotting ISFS NetCDF data. This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_, and that there is one sub-directory there, called _noqc_instrument_.
+Here is an example of reading and plotting ISFS NetCDF data. This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_. Change the arguments to _find_datasets_ to fit your system. 
+
+The dataset name, _noqc_instrument_ in this example matches the value of the global attribute _dataset_ in the NetCDF files. Change the argument to _dataset_ to match the data you have downloaded.
 
     library(isfs)
     # display top help page. html pages are much better than plain text
