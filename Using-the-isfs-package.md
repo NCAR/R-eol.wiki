@@ -8,9 +8,9 @@ Binary packages are provided for Macs, which do not need compilation. Therefore 
 
 From the R command line:
 
-    install.packages(c("eolts","eolsonde","isfs"),
-        repos=c("http://cran.us.r-project.org","https://www.eol.ucar.edu/software/R"))
-
+    option(repos=c("http://cran.us.r-project.org","https://www.eol.ucar.edu/software/R"))
+    install.packages(c("eolts","eolsonde","isfs"))
+        
 Here is an example of reading and plotting ISFS NetCDF data. This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_. Change the arguments to _find_datasets_ to fit your data directory layout. 
 
 The dataset name, _noqc_instrument_ in this example, matches the value of the global attribute _dataset_ in the NetCDF files in a sub-directory. Change the string argument passed to the _dataset_ function to match the name of the dataset you have downloaded.
