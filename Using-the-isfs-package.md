@@ -1,4 +1,4 @@
-Here is a basic example of how to install and use the **isfs** R package on a Linux or Mac system.  
+Here is a basic example of how to install and use the **isfs** R package on a Linux or Mac system, to read and analyse ISFS data in NetCDF form.  
 
 First, install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
