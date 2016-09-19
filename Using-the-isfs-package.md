@@ -6,18 +6,18 @@ Here is a basic example of how to install and use the **isfs** R package on a Li
 
 On Linux systems, installing the R packages requires compiling C and C++ code from source form. To install the compilers on RedHat systems:
 
-    dnf groupinstall "Development Tools"
+    sudo dnf groupinstall "Development Tools"
 
 On Debian:
 
-    apt-get install build-essential
+    sudo apt-get install build-essential
 
 In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**. On RedHat systems these packages typically have a **-devel** suffix, such as **fftw-devel**. On Debian they have a **-dev** suffix: **netcdf-dev**. 
 
 ## MacOS 
 R packages in binary form are provided for Macs, which do not need compilation. Therefore no extra software, other than R, should be necessary on a Mac.
  
-## Installing isfs
+## Installing R package
 
 Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
@@ -26,7 +26,7 @@ From the R command line:
     options(repos=c("http://cran.us.r-project.org","https://www.eol.ucar.edu/software/R"))
     install.packages(c("eolts","eolsonde","isfs"))
 
-# Using isfs
+# Using isfs R package
         
 Here is an example of reading and plotting ISFS NetCDF data. This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_. Change the arguments to _find_datasets_ to fit your data directory layout. 
 
@@ -55,7 +55,7 @@ The dataset name, _noqc_instrument_ in this example, matches the value of the gl
     # exit R
     q()
 
-# Updating isfs
+# Updating
 
 The EOL R packages are frequently updated. To update these packages on your system from the command line:
 
