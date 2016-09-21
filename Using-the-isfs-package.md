@@ -6,7 +6,7 @@ Here is a basic example of how to install and use the **isfs** R package on a Li
 
 On Linux systems, installing the R packages requires compiling C and C++ code from source form. To install the compilers on RedHat systems:
 
-    sudo dnf groupinstall "Development Tools"
+    sudo yum groupinstall "Development Tools"
 
 On Debian:
 
