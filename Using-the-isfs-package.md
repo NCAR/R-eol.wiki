@@ -9,12 +9,12 @@ On Linux systems, installing the R packages requires compiling C and C++ code fr
 On RedHat systems:
 
     sudo yum groupinstall "Development Tools"
-    sudo yum install netcdf-devel udunits2-devel fftw-devel GeographicLib-devel
+    sudo yum install R netcdf-devel udunits2-devel fftw-devel GeographicLib-devel
 
 On Debian:
 
     sudo apt-get update
-    sudo apt-get install build-essential netcdf-dev udunits2-dev fftw-dev GeographicLib-dev
+    sudo apt-get install R build-essential netcdf-dev udunits2-dev fftw-dev GeographicLib-dev
 
 ## MacOS 
 R packages in binary form are provided for Macs, which do not need compilation. Therefore no extra software, other than R, should be necessary on a Mac.
