@@ -19,7 +19,7 @@ On Debian:
 ## MacOS 
 R packages in binary form are provided for Macs, which do not need compilation. Therefore no extra software, other than R, should be necessary on a Mac.
  
-## Installing R package
+## Installing EOL R packages
 
 Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
