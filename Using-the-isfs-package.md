@@ -4,7 +4,7 @@ Here is a basic example of how to install and use the **isfs** R package on a Li
 
 ## Linux Development Packages
 
-On Linux systems, installing the R packages requires compiling C and C++ code from source form. In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**. On RedHat systems these packages typically have a **-devel** suffix, such as **fftw-devel**. On Debian they have a **-dev** suffix: **netcdf-dev**.
+On Linux systems, installing the R packages requires compiling C and C++ code from source form. In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**.
 
 On RedHat systems:
 
