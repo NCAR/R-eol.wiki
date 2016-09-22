@@ -4,7 +4,7 @@ This repository contains code for the R packages **eolts**, **eolsonde**, and **
 * eolsonde: Support for reading, writing, manipulating and plotting soundings.
 * isfs: Manipulations and derivations of meteorological quantities used by the NCAR EOL Integrated Surface Flux System (ISFS).
 
-These packages available on the EOL R repository, **https://www.eol.ucar.edu/software/R**. Source versions of the packages are available for Linux systems, and binary version for Macs. 
+These packages are available on the EOL R repository, **https://www.eol.ucar.edu/software/R**. Source versions of the packages are available for Linux systems, and binary version for Macs. 
 
 Due to security restrictions, a browser cannot list the contents of the EOL R repository but you can view what packages are available, by entering the exact URL of a PACKAGES file:
 
