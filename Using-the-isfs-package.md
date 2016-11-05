@@ -21,12 +21,16 @@ R packages in static binary form are provided for Macs, which do not need C++ co
  
 ## Installing EOL R packages
 
-Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line as shown below, or from the **Packages & Data** -> **Package Installer** menus in the R application on a Mac.  In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
+Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from R application, from the command-line as shown below, or with RStudio.
+
+From the R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://www.eol.ucar.edu/software/R__.
 
 From the R command line:
 
     options(repos=c("http://cran.us.r-project.org","https://www.eol.ucar.edu/software/R"))
     install.packages(c("eolts","eolsonde","isfs"))
+
+In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
 # Using isfs R package
         
