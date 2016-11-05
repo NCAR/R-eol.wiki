@@ -2,7 +2,7 @@ Here is a basic example of how to install and use the **isfs** R package on a Li
 
 # Installing isfs R package
 
-## Linux Development Packages
+## Required Linux Software Development Packages
 
 On Linux systems, installing the R packages requires compiling C and C++ code from source form. In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**.
 
