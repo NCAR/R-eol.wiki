@@ -16,7 +16,7 @@ On Debian:
     sudo apt-get update
     sudo apt-get install build-essential R netcdf-dev udunits2-dev fftw-dev GeographicLib-dev
 
-## MacOS 
+## MacOS Development Packages
 R packages in static binary form are provided for Macs, which do not need C++ compilation. Therefore no extra software, other than R, should be necessary on a Mac.
  
 ## Installing EOL R packages
