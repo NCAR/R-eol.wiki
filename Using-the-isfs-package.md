@@ -16,7 +16,7 @@ On Debian:
     sudo apt-get update
     sudo apt-get install build-essential R netcdf-dev udunits2-dev fftw-dev GeographicLib-dev
 
-Create the site library directory on RedHat or Debian, make it writable by $USER:
+If you want the packages to be available to all users on RedHat or Debian, create the site library directory and make it writable by $USER:
 
     sudo mkdir -p /usr/local/lib/R/site-library
     sudo chown $USER /usr/local/lib/R/site-library
