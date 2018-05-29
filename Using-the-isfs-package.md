@@ -33,6 +33,10 @@ From the R command line on Linux or Mac:
     options(repos=c("http://cran.us.r-project.org","https://www.eol.ucar.edu/software/R"))
     install.packages(c("eolts","eolsonde","isfs"))
 
+To install the packages for all users, in the site library:
+
+    install.packages(c("eolts","eolsonde","isfs"), lib=.Library.site[1])
+
 From the Mac R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://www.eol.ucar.edu/software/R__.  Choose **Binary Format Packages** and press **Get List**.  Select the eolsonde, eolts and isfs packages, enable **Install Dependencies** and do **Install Selected**.
 
 In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
