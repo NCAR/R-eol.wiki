@@ -26,18 +26,18 @@ R packages in static binary form are provided for Macs, which do not need C++ co
  
 ## Installing EOL R packages
 
-Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://www.eol.ucar.edu/software/R**.  This can be done from the command-line, from the R application on Macs or with RStudio.
+Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done from the command-line, from the R application on Macs or with RStudio.
 
 From the R command line on Linux or Mac:
 
-    options(repos=c("http://cran.us.r-project.org","https://www.eol.ucar.edu/software/R"))
+    options(repos=c("http://cran.us.r-project.org","https://archive.eol.ucar.edu/software/R"))
     install.packages(c("eolts","eolsonde","isfs"))
 
 To install the packages for all users, in the site library:
 
     install.packages(c("eolts","eolsonde","isfs"), lib=.Library.site[1])
 
-From the Mac R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://www.eol.ucar.edu/software/R__.  Choose **Binary Format Packages** and press **Get List**.  Select the eolsonde, eolts and isfs packages, enable **Install Dependencies** and do **Install Selected**.
+From the Mac R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://archive.eol.ucar.edu/software/R__.  Choose **Binary Format Packages** and press **Get List**.  Select the eolsonde, eolts and isfs packages, enable **Install Dependencies** and do **Install Selected**.
 
 In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
@@ -74,7 +74,7 @@ The dataset name, _noqc_instrument_ in this example, matches the value of the gl
 
 The EOL R packages are frequently updated. To update these packages on your system from the command line:
 
-    update.packages(repos="https://www.eol.ucar.edu/software/R")
+    update.packages(repos="https://archive.eol.ucar.edu/software/R")
 
 
 
