@@ -23,4 +23,4 @@ The development cycle typically consists of the following iteration:
   * `source("unitTests/runTests.R")`
   * `tests <- runTestSuite(testSuite)`
 
-When your updates are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build them, and install them on the EOL R repo, at 
+When your updates are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R.
