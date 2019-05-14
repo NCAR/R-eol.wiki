@@ -2,21 +2,21 @@ The source directories of each of the package have the following layout
 * R: R source code
 * src: C and C++ source code
 * man: help file documentation
-* tests: all .R files in this directory are run by **R CMD check**. For these packages there is only the file **doRUnit.R**, which uses the RUnit package to run tests in **inst/unitTests/runTests.R**.
+* tests: all .R files in this directory are run by `R CMD check`. For these packages there is only the file `doRUnit.R`, which uses the RUnit package to run tests in `inst/unitTests/runTests.R`.
 * inst
-  * include: C/C++ header files that may be needed by other packages, such as the isfs package needing the **R_utime.h** header from the eolts package, as provided by the **LinkingTo** parameter in **isfs/DESCRIPTION**.
-  * unitTests: all files of the form runit*.R in this directory are run by  **inst/unitTests/runTests.R**.
+  * include: C/C++ header files that may be needed by other packages, such as the isfs package needing the `R_utime.h` header from the eolts package, as provided by the `LinkingTo` parameter in `isfs/DESCRIPTION`.
+  * unitTests: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
      * data: data files used in RUnit tests
 
 The development cycle typically consists of the following iteration:
 
 1. update code, documentation, build infrastructure
-2. packages/build.sh [-e] [-s] [-i] [-c]
+2. `packages/build.sh [-e] [-s] [-i] [-c]`
    * -e: build eolts, -s: build eolsonde, -i: build isfs, -c: run **R CMD check** and its tests
    * this script places the built packages on **.Library.site[1]** (or for Macs on **.Library[1]**). These variables are set from the environment variables in **$R_HOME/etc/Renviron**. Do: **R --vanilla --slave -e 'cat(.Library.site[1]'** to see the value. On our installations it is typically **/usr/local/lib/R/site-library**. This directory must exist and you must have write permission.
 3. fix compile/run errors, repeat
-4. if tests fail, the output is not very informative.  You will likely want to run them by hand
-  * R
-  * 
-
-* 
+4. if tests fail, the output is not very informative.  You will likely want to run them by hand. Here is one way to do it:
+  * `cd R-eol/packages/eolts/inst`
+  * `R`
+  * `source("unitTests/runTests.R")`
+  * `tests <- runTestSuite(testSuite)`
