@@ -1,4 +1,4 @@
-The source directories of each of the packages have the following layout
+The directories of each of the packages have the following layout
 * R: source code
 * src: C and C++ source code
 * man: help file documentation
