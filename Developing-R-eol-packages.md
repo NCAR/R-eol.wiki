@@ -1,3 +1,9 @@
+To get up-to-speed in R development, the following are a good place to start:
+
+* https://www.r-project.org/
+* https://cran.r-project.org/doc/manuals/r-release/R-exts.pdf
+* https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
+
 The directories of each of the packages have the following layout
 * R: source code
 * src: C and C++ source code
