@@ -15,7 +15,7 @@ The development cycle typically consists of the following iteration:
    * -e: build eolts, -s: build eolsonde, -i: build isfs
    * this script places the built packages on **.Library.site[1]** (or for Macs on **.Library[1]**). These variables are set from the environment variables in **$R_HOME/etc/Renviron**. Do: **R --vanilla --slave -e 'cat(.Library.site[1]'** to see the value. On our installations it is typically **/usr/local/lib/R/site-library**. This directory must exist and you must have write permission.  Do `R RHOME` to see the value of `$R_HOME`.
 3. fix compile/run errors, repeat
-4. `packages/build.sh -c [-e] [-s] [-i]`
+4. run checks and tests: `packages/build.sh -c [-e] [-s] [-i]`
     * -c: run `R CMD check` and its tests on one or more packages
 5. if tests fail, the output is not very informative.  You will likely want to run them by hand. Here is one way to do run the tests for **eolts**, for example:
   * `cd R-eol/packages/eolts/inst`
