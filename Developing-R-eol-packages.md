@@ -16,17 +16,27 @@ The directories of each of the packages have the following layout:
   * unitTests: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
      * data: data files used in RUnit tests
 
-## Development Cycle
-The development cycle typically consists of the following iteration:
+## Build Script
+A `build.sh` script is provided in the `packages` directory, which does the following to build and optionally test a package:
 
-1. update code, documentation, build infrastructure
-2. `packages/build.sh [-e] [-s] [-i]`
+1. Runs `git describe` to determine the version number of the package
+2. Writes the version to the `DESCRIPTION` file for the package
+3. `R CMD build` to create the package source tar.gz file
+4. `R CMD INSTALL` to compile the source and install it in an R site library (see below)
+5. Optionally runs `R CMD check` on the source tar file, which builds it (again) and runs the R checks and tests.
+
+`build.sh` places the built packages on `.Library.site[1]` (or for Macs on `.Library[1]`. These variables are set from the environment variables in `$R_HOME/etc/Renviron`.  Use `R RHOME` to see the value of `$R_HOME`. Do: `R --vanilla --slave -e 'cat(.Library.site[1])'` to see the library destination. On our linux installations it is typically `/usr/local/lib/R/site-library`. This directory must exist and you must have write permission.
+
+## Development Cycle
+A development cycle typically consists of the following:
+
+1. Update code, documentation, or the build infrastructure
+2. `cd packages; ./build.sh [-e] [-s] [-i]`
    * -e: build eolts, -s: build eolsonde, -i: build isfs
-   * this script places the built packages on **.Library.site[1]** (or for Macs on **.Library[1]**). These variables are set from the environment variables in `$R_HOME/etc/Renviron`. Do: `R --vanilla --slave -e 'cat(.Library.site[1]'` to see the value. On our installations it is typically `/usr/local/lib/R/site-library`. This directory must exist and you must have write permission.  Do `R RHOME` to see the value of `$R_HOME`.
-3. fix compile/run errors, repeat
-4. run checks and tests: `packages/build.sh -c [-e] [-s] [-i]`
-    * -c: run `R CMD check` and its tests on one or more packages
-5. if tests fail, the output is not very informative.  You will likely want to run them by hand, as follows, for the **eolts** package in this example:
+3. Fix compile/run errors, repeat
+4. Run checks and tests: `./build.sh -c [-e] [-s] [-i]`
+    * -c: run `R CMD check` and its tests on the packages
+5. If tests fail, the output is not very informative.  You will likely want to run them by hand, as follows, for the **eolts** package in this example:
   * `cd R-eol/packages/eolts/inst`
   * `R`
   * `source("unitTests/runTests.R")`
