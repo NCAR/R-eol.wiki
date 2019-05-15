@@ -20,10 +20,11 @@ The directories of each of the packages have the following layout:
 A `build.sh` script is provided in the `packages` directory, which does the following to build and optionally test a package:
 
 1. Runs `git describe` to determine the version number of the package
-2. Writes the version to the `DESCRIPTION` file for the package
-3. `R CMD build` to create the package source tar.gz file
-4. `R CMD INSTALL` to compile the source and install it in an R site library (see below)
-5. Optionally runs `R CMD check` on the source tar file, which compiles it (again) and runs the R checks and tests.
+1. Writes the version to the `DESCRIPTION` file for the package
+1. Runs `autoreconf` to update the Makefile configuration
+1. `R CMD build` to create the package source tar.gz file
+1. `R CMD INSTALL` to compile the source and install it in an R site library (see below)
+1. Optionally runs `R CMD check` on the source tar file, which compiles it (again) and runs the R checks and tests.
 
 `build.sh` places the built packages on `.Library.site[1]` (or for Macs on `.Library[1]`). These variables are set from the environment variables in `$R_HOME/etc/Renviron`.  Run `R RHOME` to see the value of `$R_HOME`. Do  `R --vanilla --slave -e 'cat(.Library.site[1])'` to see the library destination. On our linux installations it is typically `/usr/local/lib/R/site-library`. This directory must exist and you must have write permission.
 
@@ -31,12 +32,12 @@ A `build.sh` script is provided in the `packages` directory, which does the foll
 A development cycle typically consists of the following:
 
 1. Update code, documentation, or the build infrastructure
-2. `cd packages; ./build.sh [-e] [-s] [-i]`
+1. `cd packages; ./build.sh [-e] [-s] [-i]`
     * `-e`: build eolts, `-s`: build eolsonde, `-i`: build isfs
-3. Fix compile/run errors, repeat
-4. Run checks and tests: `./build.sh -c [-e] [-s] [-i]`
+1. Fix compile/run errors, repeat
+1. Run checks and tests: `./build.sh -c [-e] [-s] [-i]`
     * `-c-`: run `R CMD check` and its tests on the packages
-5. If tests fail, the output is not very informative.  You will likely want to run them by hand, as follows, for the **eolts** package in this example:
+1. If tests fail, the output is not very informative.  You will likely want to run them by hand, as follows, for the **eolts** package in this example:
 >     cd packages/eolts/inst
 >     R
 >     source("unitTests/runTests.R")
