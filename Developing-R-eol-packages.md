@@ -4,13 +4,13 @@ To get up-to-speed in R development, the following are a good place to start:
 * https://cran.r-project.org/doc/manuals/r-release/R-exts.pdf
 * https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
 
-The directories of each of the packages have the following layout
+The directories of each of the packages have the following layout:
 * R: source code
 * src: C and C++ source code
 * man: help file documentation
 * tests: all .R files in this directory are run by `R CMD check`. For these packages there is only the file `doRUnit.R`, which uses the RUnit package to run tests in `inst/unitTests/runTests.R`.
 * inst
-  * include: C/C++ header files that may be needed by other packages, such as the isfs package needing the `R_utime.h` header from the eolts package, as provided by the `LinkingTo` parameter in `isfs/DESCRIPTION`.
+  * include: C/C++ header files for linking from other packages, as specified by the `LinkingTo` parameter in the package `DESCRIPTION` file.
   * unitTests: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
      * data: data files used in RUnit tests
 
