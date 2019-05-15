@@ -21,7 +21,7 @@ A `build.sh` script is provided in the `packages` directory, which does the foll
 
 1. Runs `git describe` to determine the version number of the package
 1. Writes the version to the `DESCRIPTION` file for the package
-1. Runs `autoreconf` to update the Makefile configuration
+1. Runs `autoreconf` to generate `configure` from `configure.ac`.
 1. `R CMD build` to create the package source tar.gz file
 1. `R CMD INSTALL` to compile the source and install it in an R site library (see below)
 1. Optionally runs `R CMD check` on the source tar file, which compiles it (again) and runs the complete suite of R checks and tests, including the `unitTests`.
