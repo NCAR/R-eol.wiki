@@ -7,14 +7,14 @@ To get up-to-speed on R development, the following are a good place to start:
 
 ## Package Directory Structure
 The directories of each of the packages have the following layout:
-* R: source code
-* src: C and C++ source code
-* man: help file documentation
-* tests: all .R files in this directory are run by `R CMD check`. For these packages there is only the file `doRUnit.R`, which uses the RUnit package to run tests in `inst/unitTests/runTests.R`.
-* inst
-  * include: C/C++ header files for linking from other packages, as specified by the `LinkingTo` parameter in the package `DESCRIPTION` file.
-  * unitTests: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
-     * data: data files used in RUnit tests
+* `R`: source code
+* `src`: C and C++ source code
+* `man`: help file documentation
+* `tests`: all .R files in this directory are run by `R CMD check`. For these packages there is only the file `doRUnit.R`, which uses the RUnit package to run tests in `inst/unitTests/runTests.R`.
+* `inst`
+  * `include`: C/C++ header files for linking from other packages, as specified by the `LinkingTo` parameter in the package `DESCRIPTION` file.
+  * `unitTests`: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
+     * `data`: data files used in RUnit tests
 
 ## Build Script
 A `build.sh` script is provided in the `packages` directory, which does the following to build and optionally test a package:
