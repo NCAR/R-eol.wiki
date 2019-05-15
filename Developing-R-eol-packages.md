@@ -23,10 +23,10 @@ The development cycle typically consists of the following iteration:
 3. fix compile/run errors, repeat
 4. run checks and tests: `packages/build.sh -c [-e] [-s] [-i]`
     * -c: run `R CMD check` and its tests on one or more packages
-5. if tests fail, the output is not very informative.  You will likely want to run them by hand. Here is one way to do run the tests for **eolts**, for example:
+5. if tests fail, the output is not very informative.  You will likely want to run them by hand, as follows, for the **eolts** package in this example:
   * `cd R-eol/packages/eolts/inst`
   * `R`
   * `source("unitTests/runTests.R")`
   * `tests <- runTestSuite(testSuite)`
 
-When your updates are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R.
+When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R.
