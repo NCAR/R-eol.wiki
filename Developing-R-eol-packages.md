@@ -25,7 +25,7 @@ A `build.sh` script is provided in the `packages` directory, which does the foll
 4. `R CMD INSTALL` to compile the source and install it in an R site library (see below)
 5. Optionally runs `R CMD check` on the source tar file, which builds it (again) and runs the R checks and tests.
 
-`build.sh` places the built packages on `.Library.site[1]` (or for Macs on `.Library[1]`. These variables are set from the environment variables in `$R_HOME/etc/Renviron`.  Use `R RHOME` to see the value of `$R_HOME`. Do: `R --vanilla --slave -e 'cat(.Library.site[1])'` to see the library destination. On our linux installations it is typically `/usr/local/lib/R/site-library`. This directory must exist and you must have write permission.
+`build.sh` places the built packages on `.Library.site[1]` (or for Macs on `.Library[1]`). These variables are set from the environment variables in `$R_HOME/etc/Renviron`.  Run `R RHOME` to see the value of `$R_HOME`. Do  `R --vanilla --slave -e 'cat(.Library.site[1])'` to see the library destination. On our linux installations it is typically `/usr/local/lib/R/site-library`. This directory must exist and you must have write permission.
 
 ## Development Cycle
 A development cycle typically consists of the following:
