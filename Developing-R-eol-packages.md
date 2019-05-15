@@ -35,12 +35,8 @@ A development cycle typically consists of the following:
 1. `cd packages; ./build.sh [-e] [-s] [-i]`
     * `-e`: build eolts, `-s`: build eolsonde, `-i`: build isfs
 1. Fix compile/run errors, repeat
-1. Run checks and tests: `./build.sh -c [-e] [-s] [-i]`
-    * `-c-`: run `R CMD check` and its tests on the packages
-1. If tests fail, the output is not very informative.  You will likely want to run them by hand, as follows, for the **eolts** package in this example:
->     cd packages/eolts/inst
->     R
->     source("unitTests/runTests.R")
->     tests <- runTestSuite(testSuite) 
+1. Run checks and tests: `./build.sh [-c] [-t] [-e] [-s] [-i]`
+    * `-c`: run `R CMD check` to chack and tests a packages, including the `unitTests`.
+    * `-t`: run only the `unitTests` for a package, and not the full suite of R checks. This also gives more verbose output for the `unitTests` than `-c`.
 
 When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES.
