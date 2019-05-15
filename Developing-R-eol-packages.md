@@ -38,6 +38,6 @@ A development cycle typically consists of the following:
 1. Fix compile/run errors, repeat.
 1. Run checks and tests: `./build.sh [-c] [-t] [-e] [-s] [-i]`
     * `-c`: run `R CMD check` to check and test packages, including the `unitTests`.
-    * `-t`: run only the `unitTests` for a package, and not the full suite of R checks. This also gives more verbose output for the `unitTests` than `-c`.
+    * `-t`: run only the `unitTests` for a package. This also gives more verbose output for the `unitTests` than `-c`.
 
 When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES.
