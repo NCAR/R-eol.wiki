@@ -74,6 +74,7 @@ The dataset name, _noqc_instrument_ in this example, matches the value of the gl
 
 The EOL R packages are frequently updated. To update these packages on your system from the command line:
 
+    R --vanilla
     update.packages(repos="https://archive.eol.ucar.edu/software/R")
 
 
