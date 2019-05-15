@@ -1,9 +1,11 @@
-To get up-to-speed in R development, the following are a good place to start:
+## R Documentation
+To get up-to-speed on R development, the following are a good place to start:
 
 * https://www.r-project.org/
 * https://cran.r-project.org/doc/manuals/r-release/R-exts.pdf
 * https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
 
+## Package Directory Structure
 The directories of each of the packages have the following layout:
 * R: source code
 * src: C and C++ source code
@@ -14,6 +16,7 @@ The directories of each of the packages have the following layout:
   * unitTests: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
      * data: data files used in RUnit tests
 
+## Development Cycle
 The development cycle typically consists of the following iteration:
 
 1. update code, documentation, build infrastructure
