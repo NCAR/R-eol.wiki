@@ -1,12 +1,23 @@
-In order to build the **eolts**, **isfs** and **eolsonde** packages from source form on a Mac you need to install some software development packages.
-* netCDF
 
-**homebrew** is a tool for installing development packages on a Mac.
+The primary documentation on creating R packages is:
+https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages
 
-* Install homebrew, see http://brew.sh/index.html
+First install the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
+Then update the dependency packages from the R command line:
 
+    options(repos=c("http://cran.us.r-project.org"))
+    install.packages(c("splusTimeDate","gWidgets2","splusTimeSeries", "quantreg", "maps", "Rcpp"))
 
-Then, with homebrew:
-* brew install netcdf
+In order to build the **eolts**, **isfs** and **eolsonde** packages from source on a Mac you need to install some software development packages. **homebrew** is a tool for installing development packages on a Mac.
+
+First install homebrew, see http://brew.sh/index.html.  Then with homebrew:
+
+    brew install netcdf
+    brew install udunits
+    brew install fftw
+    brew install geographiclib
+    brew install pkg-config
+    brew install autoconf
+    brew install automake
 
