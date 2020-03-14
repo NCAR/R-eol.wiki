@@ -33,7 +33,7 @@ In order to build documentation in PDF form, you need the pdflatex command. That
 
 ## Download and Build the R-eol packages
 
-Then clone the R-eol repo:
+Clone the R-eol repo and build the packages from source:
 
     cd somewhere
     git clone http://github.com/NCAR/R-eol.git
@@ -41,5 +41,6 @@ Then clone the R-eol repo:
     ./build.sh -e -i -s
 
 ## R Documentation on Developing Packages
+
 The reference documentation on creating R packages is:
 https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages.
