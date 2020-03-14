@@ -31,18 +31,18 @@ Currently a static library for GeographicLib is not available for macOS.  Theref
 
 Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done from the command-line, from the R application on Macs or with RStudio.
 
-### Linux or Mac
+### Install on Linux or Mac from command line
 
-From the R command line on Linux or Mac:
-
+    R --vanilla
     options(repos=c("http://cran.us.r-project.org","https://archive.eol.ucar.edu/software/R"))
     install.packages(c("eolts","eolsonde","isfs"))
 
-To install the packages for all users, in the site library:
+On a multi-user server system, install the packages for all users, in the site library:
 
     install.packages(c("eolts","eolsonde","isfs"), lib=.Library.site[1])
 
 ### Mac R App
+
 From the Mac R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://archive.eol.ucar.edu/software/R__.  Choose **Binary Format Packages** and press **Get List**.  Select the eolsonde, eolts and isfs packages, enable **Install Dependencies** and do **Install Selected**.
 
 ### Rstudio
