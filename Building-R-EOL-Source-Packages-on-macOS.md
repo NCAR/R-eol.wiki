@@ -15,7 +15,9 @@ Then, from the R command line, install or update the R packages used by **eolts*
 
 In order to build the **eolts**, **isfs** and **eolsonde** packages from source on a Mac you need to install some software development packages. **homebrew** is a tool for installing development packages on a Mac.
 
-First install homebrew, see http://brew.sh/index.html.  Then with homebrew:
+First install homebrew, see http://brew.sh/index.html.
+
+Then with homebrew:
 
     brew install netcdf
     brew install udunits
@@ -25,7 +27,7 @@ First install homebrew, see http://brew.sh/index.html.  Then with homebrew:
     brew install autoconf
     brew install automake
 
-## pdflatex
+## pdflatex (not critical)
 
 In order to build documentation in PDF form, you need the pdflatex command. That command is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
 
@@ -38,5 +40,6 @@ Then clone the R-eol repo:
     cd R-eol/packages
     ./build.sh -e -i -s
 
+## R Documentation on Developing Packages
 The reference documentation on creating R packages is:
 https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages.
