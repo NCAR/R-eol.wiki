@@ -11,5 +11,5 @@ Due to security restrictions, a browser cannot list the contents of the EOL R re
 * http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 * http://archive.eol.ucar.edu/software/R/bin/macosx/mavericks/contrib/3.3/PACKAGES
 * http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
-​* http://archive.eol.ucar.edu/software/R/bin/windows/contrib/3.2.3/PACKAGES
+* http://archive.eol.ucar.edu/software/R/bin/windows/contrib/3.2.3/PACKAGES
 
