@@ -24,6 +24,8 @@ If you want the packages to be available to all users on RedHat or Debian, creat
 Up-to-date binary R packages for macOS _may_ be available on the EOL R repository. These are binary packages which don't need C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C++ development environment on their system.
 
 Therefore, try to install the R-eol packages as shown below. If that fails you may have to build them from source. See [Building-R-eol-source-packages-on-MacOSX](https://github.com/NCAR/R-eol/wiki/Building-R-eol-source-packages-on-MacOSX)
+
+Currently a static library for GeographicLib is not available for macOS.  Therefore, at a minimum, the GeograpicLic software development package may be needed on your system, if you want to use the **eolsonde** R package.
  
 ## Installing EOL R packages
 
