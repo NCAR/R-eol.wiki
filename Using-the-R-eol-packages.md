@@ -1,5 +1,3 @@
-Here is a basic example of how to install and use the **isfs** R package on a Linux or Mac system, to read and analyse ISFS data in NetCDF form.
-
 # Installing R-eol packages
 
 ## Required Linux Software Development Packages
