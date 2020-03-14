@@ -21,12 +21,17 @@ If you want the packages to be available to all users on RedHat or Debian, creat
     sudo mkdir -p /usr/local/lib/R/site-library
     sudo chown $USER /usr/local/lib/R/site-library
 
-## MacOS Development Packages
-R packages in static binary form are provided for Macs, which do not need C++ compilation. Therefore no extra software, other than R, should be necessary on a Mac.
+## Installing R-eol packages on macOS
+
+Up-to-date binary R packages for macOS _may_ be available on the EOL R repository. These are binary packages which don't need C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C++ development environment on their system.
+
+Therefore, try to install the R-eol packages as shown below. If that fails you may have to build them from source. See [Building-R-eol-source-packages-on-MacOSX](https://github.com/NCAR/R-eol/wiki/Building-R-eol-source-packages-on-MacOSX)
  
 ## Installing EOL R packages
 
 Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done from the command-line, from the R application on Macs or with RStudio.
+
+### Linux or Mac
 
 From the R command line on Linux or Mac:
 
@@ -37,8 +42,10 @@ To install the packages for all users, in the site library:
 
     install.packages(c("eolts","eolsonde","isfs"), lib=.Library.site[1])
 
+### Mac R App
 From the Mac R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://archive.eol.ucar.edu/software/R__.  Choose **Binary Format Packages** and press **Get List**.  Select the eolsonde, eolts and isfs packages, enable **Install Dependencies** and do **Install Selected**.
 
+### Rstudio
 In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
 # Using isfs R package
@@ -72,7 +79,7 @@ The dataset name, _noqc_instrument_ in this example, matches the value of the gl
 
 # Updating
 
-The EOL R packages are frequently updated. To update these packages on your system:
+To update the R-eol packages on your system:
 
     R --vanilla
     update.packages(repos="https://archive.eol.ucar.edu/software/R")
