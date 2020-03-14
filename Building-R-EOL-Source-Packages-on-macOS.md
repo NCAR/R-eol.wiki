@@ -1,9 +1,9 @@
 ## Xcode
-Install Xcode from the Mac App store.
+Install Xcode from the "App Store..." under the main Apple menu.
 
 ## R and necessary R packages
 
-First install the latest version of R, from https://cran.r-project.org/bin/macosx/.
+Install or upgrade to the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
 Then, from the R command line, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
 
