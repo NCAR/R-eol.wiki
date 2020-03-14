@@ -41,3 +41,18 @@ A development cycle typically consists of the following:
     * `-t`: run only the `unitTests` for a package. This also gives more verbose output for the `unitTests` than `-c`.
 
 When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES.
+
+### Debugging the configure step
+
+If you get errors when installing a package from source form, such as a header file or library not found, or claiming that the compiler can't create executables, then run ./configure by hand, and look at config.log. For example: 
+
+    cd R-eol/packages/eolts
+    ./configure
+    more config.log
+
+If there are errors in building a package on the CRAN repository, then download the tar file by hand, unpack it and
+
+    tar xzf RNetCDF_1.2-1.tar.gz
+    cd RNetCDF
+    LIBS="-lhdf5 -lhdf5_hl" ./configure
+    more config.log
