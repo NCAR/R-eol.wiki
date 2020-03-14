@@ -1,13 +1,13 @@
-
-The primary documentation on creating R packages is:
+Background info:The primary documentation on creating R packages is:
 https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages
 
 First install the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
-Then update the dependency packages from the R command line:
+Then, from the R command line, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
 
+    R --vanilla
     options(repos=c("http://cran.us.r-project.org"))
-    install.packages(c("splusTimeDate","gWidgets2","splusTimeSeries", "quantreg", "maps", "Rcpp"))
+    install.packages(c("splusTimeDate","gWidgets2","splusTimeSeries", "quantreg", "maps", "Rcpp", "RUnit"))
 
 In order to build the **eolts**, **isfs** and **eolsonde** packages from source on a Mac you need to install some software development packages. **homebrew** is a tool for installing development packages on a Mac.
 
