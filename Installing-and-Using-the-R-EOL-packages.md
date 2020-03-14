@@ -90,9 +90,9 @@ The eolsonde package uses the GeographicLib software to compute altitudes above 
 
 If you want to use the geoid_height function in eolsonde, you need one or more geoid models, which are available in tar.bz2 files from http://sourceforge.net/projects/geographiclib/files/geoids-distrib/. 
 
-cd /usr/local/share
-mkdir GeographicLib
-cd GeographicLib
-tar xjf ~/Downloads/egm96-5.tar.bz2
-tar xjf ~/Downloads/egm2008-1.tar.bz2
+    cd /usr/local/share
+    mkdir GeographicLib
+    cd GeographicLib
+    tar xjf ~/Downloads/egm96-5.tar.bz2
+    tar xjf ~/Downloads/egm2008-1.tar.bz2
 
