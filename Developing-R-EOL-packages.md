@@ -50,9 +50,9 @@ If you get errors when installing a package from source form, such as a header f
     ./configure
     more config.log
 
-If there are errors in building a package on the CRAN repository, then download the tar file by hand, unpack it and
+If there are errors in building a package on the CRAN repository, then download the tar file by hand, unpack it and run configure:
 
     tar xzf RNetCDF_1.2-1.tar.gz
     cd RNetCDF
-    LIBS="-lhdf5 -lhdf5_hl" ./configure
+    LIBS="-lhdf5 -lhdf5_hl" ./configure  # example of changing LIBS
     more config.log
