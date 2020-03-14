@@ -1,6 +1,6 @@
 Here is a basic example of how to install and use the **isfs** R package on a Linux or Mac system, to read and analyse ISFS data in NetCDF form.
 
-# Installing isfs R package
+# Installing R-eol packages
 
 ## Required Linux Software Development Packages
 
@@ -84,5 +84,15 @@ To update the R-eol packages on your system:
     R --vanilla
     update.packages(repos="https://archive.eol.ucar.edu/software/R")
 
+# eolsonde and GeographicLib
 
+The eolsonde package uses the GeographicLib software to compute altitudes above the geoid.
+
+If you want to use the geoid_height function in eolsonde, you need one or more geoid models, which are available in tar.bz2 files from http://sourceforge.net/projects/geographiclib/files/geoids-distrib/. 
+
+cd /usr/local/share
+mkdir GeographicLib
+cd GeographicLib
+tar xjf ~/Downloads/egm96-5.tar.bz2
+tar xjf ~/Downloads/egm2008-1.tar.bz2
 
