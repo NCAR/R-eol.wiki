@@ -1,5 +1,5 @@
-Background info:The primary documentation on creating R packages is:
-https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages
+The reference documentation on creating R packages is:
+https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages.
 
 First install the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
@@ -21,3 +21,8 @@ First install homebrew, see http://brew.sh/index.html.  Then with homebrew:
     brew install autoconf
     brew install automake
 
+Then clone the R-eol repo:
+    cd somewhere
+    git clone http://github.com/NCAR/R-eol.git
+    cd R-eol/packages
+    ./build.sh -e -i -s
