@@ -1,6 +1,3 @@
-The reference documentation on creating R packages is:
-https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages.
-
 First install the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
 Then, from the R command line, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
@@ -26,3 +23,6 @@ Then clone the R-eol repo:
     git clone http://github.com/NCAR/R-eol.git
     cd R-eol/packages
     ./build.sh -e -i -s
+
+The reference documentation on creating R packages is:
+https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages.
