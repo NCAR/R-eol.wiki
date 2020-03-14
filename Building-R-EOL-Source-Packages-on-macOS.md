@@ -25,6 +25,10 @@ First install homebrew, see http://brew.sh/index.html.  Then with homebrew:
     brew install autoconf
     brew install automake
 
+## pdflatex
+
+In order to build documentation in PDF form, you need the pdflatex command. That command is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
+
 ## Download and Build the R-eol packages
 
 Then clone the R-eol repo:
