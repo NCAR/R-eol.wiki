@@ -19,6 +19,7 @@ First install homebrew, see http://brew.sh/index.html.  Then with homebrew:
     brew install automake
 
 Then clone the R-eol repo:
+
     cd somewhere
     git clone http://github.com/NCAR/R-eol.git
     cd R-eol/packages
