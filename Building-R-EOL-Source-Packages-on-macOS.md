@@ -17,7 +17,7 @@ In order to build the **eolts**, **isfs** and **eolsonde** packages from source 
 
 First install homebrew, see http://brew.sh/index.html.
 
-Then with homebrew:
+Then, in a terminal window:
 
     brew install netcdf
     brew install udunits
@@ -29,7 +29,7 @@ Then with homebrew:
 
 ## pdflatex (not critical)
 
-In order to build documentation in PDF form, you need the pdflatex command. That command is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
+Building PDF documentation, requires the pdflatex command, which is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
 
 ## Download and Build the R-eol packages
 
