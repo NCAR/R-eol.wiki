@@ -1,14 +1,14 @@
+## Install/update R 
+
+Install or upgrade to the latest version of R, from https://cran.r-project.org/bin/macosx/.
+
 ## Install Xcode
+
 Xcode contains the C and C++ development environment for Mac.  It is available from the "App Store..." under the main Apple menu.
 
 ## Install XQuartz
 
 https://www.xquartz.org/
-
-## Install/update R 
-
-Install or upgrade to the latest version of R, from https://cran.r-project.org/bin/macosx/.
-
 ## Install Necessary R packages
 
 Then, from R, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
