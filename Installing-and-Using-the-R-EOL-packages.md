@@ -28,7 +28,7 @@ Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repo
 
 Up-to-date binary R packages for macOS _may_ be available on the EOL R repository. These are binary packages which don't need C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C++ development environment on their system.
 
-Therefore, it should be easiest to install the R-eol packages as in binary form on a Mac shown below. If that fails you may have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](https://github.com/NCAR/R-eol/wiki/Building-R-EOL-Source-Packages-on-macOS)
+Therefore, it should be easiest to install the R-eol packages as in binary form on a Mac shown in [Mac binary packages](#build-and-install-binary-packages-on-mac). If that fails you will have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](Building-R-EOL-Source-Packages-on-macOS)
 
 Currently a static library for GeographicLib is not available for macOS.  Therefore, the GeograpicLib software development package may be needed on your system, if you want to use the **eolsonde** R package.
  
