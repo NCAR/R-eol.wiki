@@ -25,7 +25,7 @@ Up-to-date binary R packages for macOS _may_ be available on the EOL R repositor
 
 Therefore, try to install the R-eol packages as shown below. If that fails you may have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](https://github.com/NCAR/R-eol/wiki/Building-R-EOL-Source-Packages-on-macOS)
 
-Currently a static library for GeographicLib is not available for macOS.  Therefore, at a minimum, the GeograpicLic software development package may be needed on your system, if you want to use the **eolsonde** R package.
+Currently a static library for GeographicLib is not available for macOS.  Therefore, the GeograpicLib software development package may be needed on your system, if you want to use the **eolsonde** R package.
  
 ## Installing EOL R packages
 
