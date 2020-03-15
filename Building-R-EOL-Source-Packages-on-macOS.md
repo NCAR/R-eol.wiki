@@ -1,12 +1,12 @@
-## Install/update R 
+## Install/Update R 
 
-Install or upgrade to the latest version of R, from https://cran.r-project.org/bin/macosx/.
+Install or update to the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
-## Install/Upgrade Xcode
+## Install/Update Xcode
 
 Xcode contains the C and C++ development environment for Mac.  It is available from the "App Store..." under the main Apple menu.
 
-## Install/Upgrade XQuartz
+## Install/Update XQuartz
 
 XQuartz provides the X.Org X Window System for macOS.  Download it from https://www.xquartz.org/.
 
