@@ -3,7 +3,7 @@
 
 ## Required Linux Software Development Packages
 
-On Linux systems, installing the R packages requires compiling C and C++ code from source form. In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**.
+On Linux systems, installing R packages requires compiling C and C++ code from source. In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**.
 
 On RedHat systems (on Fedora, substitute "dnf" for "yum"):
 
