@@ -8,8 +8,8 @@ Xcode contains the C and C++ development environment for Mac.  It is available f
 
 ## Install/Upgrade XQuartz
 
-R recommend that XQuartz be upgraded on a 
-https://www.xquartz.org/
+R recommends: "Always re-install XQuartz when upgrading your macOS to a new major version."  https://www.xquartz.org/
+
 ## Install Necessary R packages
 
 Then, from R, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
