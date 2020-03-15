@@ -7,6 +7,8 @@ On Linux systems, installing the R packages requires compiling C and C++ code fr
 
 On RedHat systems:
 
+On Fedora, substitute "dnf" for "yum", below.
+
     sudo yum groupinstall "Development Tools"
     sudo yum install R netcdf-devel udunits2-devel fftw-devel GeographicLib-devel
 
