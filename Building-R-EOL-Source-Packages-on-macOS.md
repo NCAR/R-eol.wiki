@@ -1,9 +1,11 @@
-## Xcode
-Install Xcode from the "App Store..." under the main Apple menu.
+## Install Xcode
+Xcode contains the C and C++ development environment for Mac.  It is available from the "App Store..." under the main Apple menu.
 
-## R and necessary R packages
+## Install/update R 
 
 Install or upgrade to the latest version of R, from https://cran.r-project.org/bin/macosx/.
+
+## Install Necessary R packages
 
 Then, from R, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
 
@@ -33,11 +35,11 @@ Building PDF documentation, requires the pdflatex command, which is available in
 
 ## Build and Install from a source package on the EOL R Repository
 
-If a source package exists on the EOL R repository with a newer version than the most recent binary package, the **install.packages** function will ask if you want to build from the source package (do not add a type="binary" option):
+If a source package exists on the EOL R repository with a newer version than the most recent macOS binary package, the **install.packages** function will, by default, ask if you want to build from the source package. Or you can add a **type="source"** option to force a build from source:
 
     R --vanilla
     options(repos=c("http://cran.us.r-project.org","https://archive.eol.ucar.edu/software/R"))
-    install.packages(c("eolts","eolsonde","isfs"))
+    install.packages(c("eolts","eolsonde","isfs"), type="source")
     
 ## Build and Install from a git clone
 
