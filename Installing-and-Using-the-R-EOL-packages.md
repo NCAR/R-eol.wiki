@@ -15,7 +15,7 @@ On Debian:
     sudo apt-get update
     sudo apt-get install build-essential R netcdf-dev udunits2-dev fftw-dev GeographicLib-dev
 
-If you want the packages to be available to all users on RedHat or Debian, create the site library directory and make it writable by $USER:
+If you want the packages to be available to all users on RedHat or Debian, create the site library directory and make it writable by your $USER (or group):
 
     sudo mkdir -p /usr/local/lib/R/site-library
     sudo chown $USER /usr/local/lib/R/site-library
@@ -26,12 +26,14 @@ Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repo
 
 ### Binary Packages on macOS
 
-Up-to-date binary R packages for macOS _may_ be available on the EOL R repository. These are binary packages which don't need C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C++ development environment on their system.
+Up-to-date binary R packages for macOS **_may_** be available on the EOL R repository. These are binary packages which don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C/C++ development environment on their system.  
 
-Therefore, it should be easiest to install the R-eol packagesin binary form on a Mac shown in [Mac binary packages](#build-and-install-binary-packages-on-mac). If that fails you will have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](Building-R-EOL-Source-Packages-on-macOS)
+However, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac may lag behind the source versions as changes are made.
 
-Currently a static library for GeographicLib is not available for macOS.  Therefore, the GeograpicLib software development package may be needed on your system, if you want to use the **eolsonde** R package.
- 
+Also, a static library for GeographicLib is not currently available for macOS, and so the shareable library in the GeographicLib software development package will be needed, if you want to use the **eolsonde** R package.
+
+On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version and you have the GeographicLib software package and shareable library or do not need the eolsonde package, you can install the binary.  If not, you will have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
+
 ### Build and Install source packages on Linux or Mac
 
     R --vanilla
@@ -44,13 +46,13 @@ On a multi-user server system, install the packages for all users, in the site l
 
 ### Build and Install binary packages on Mac
 
-If there is a newer version of a source package on the EOL R repository than the most recent binary package, **install.packages** will ask if you want to upload, build and install the source package.  To force a binary install on a Mac, enter "no" or add a type="binary" option to **install.packages**:
+To force a binary install on a Mac, add a type="binary" option to **install.packages**:
 
     install.packages(c("eolts","eolsonde","isfs"), type="binary")
 
 ### Mac R App
 
-From the Mac R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://archive.eol.ucar.edu/software/R__.  Choose **Binary Format Packages** and press **Get List**.  Select the eolsonde, eolts and isfs packages, enable **Install Dependencies** and do **Install Selected**.
+From the Mac R application, under **Packages & Data** -> **Package Installer**, choose **Other Repository**, with a value of __https://archive.eol.ucar.edu/software/R__.  Select **Binary Format Packages** to force a binary install. Then **Get List**, select the  eolts, isfs and eolsonde packages, enable **Install Dependencies** and do **Install Selected**.
 
 ### Rstudio
 In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
