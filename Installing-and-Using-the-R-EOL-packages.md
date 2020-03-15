@@ -26,7 +26,7 @@ Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repo
 
 ### Binary Packages on macOS
 
-Up-to-date binary R packages for macOS are be available on the EOL R repository. These are binary packages which don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C/C++ development environment on their system.  
+Up-to-date binary R packages for macOS **_may_** be available for your version of R and macOS on the EOL R repository. These are binary packages which don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C/C++ development environment on their system.  
 
 However, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac may lag behind the source versions as changes are made.
 
