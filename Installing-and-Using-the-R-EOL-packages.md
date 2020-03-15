@@ -26,13 +26,13 @@ Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repo
 
 ### Binary Packages on macOS
 
-Up-to-date binary R packages for macOS **_may_** be available for your version of R and macOS on the EOL R repository. These binary packages don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need to maintain a C/C++ development environment on their system.  
+Up-to-date binary R packages for macOS **_may_** be available for your version of R and macOS on the EOL R repository. These binary packages don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system.
 
 However, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac may lag behind the source versions as changes are made.
 
-Also, a static library for GeographicLib is not currently available for macOS, and so the shareable library in the GeographicLib software development package will be needed, if you want to use the **eolsonde** R package.
+Also, a static library for GeographicLib is not currently available for macOS, and so the shareable library in the GeographicLib development package will be needed, if you want to use the **eolsonde** R package.
 
-On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version and you have the GeographicLib software package and shareable library or do not need the eolsonde package, you can install the binary.  If not, you will have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
+On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version and you have the GeographicLib shareable library or do not need the eolsonde package, you can install the binary.  If not, you will have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
 
 ### Build and Install source packages on Linux or Mac
 
