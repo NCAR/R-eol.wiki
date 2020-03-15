@@ -31,7 +31,7 @@ Then, in a terminal window:
 
 Building PDF documentation, requires the pdflatex command, which is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
 
-## Download and Build the R-eol packages
+## Build and Install from a git clone
 
 Clone the R-eol repo and build the packages from source:
 
@@ -40,7 +40,9 @@ Clone the R-eol repo and build the packages from source:
     cd R-eol/packages
     ./build.sh -e -i -s
 
-## R Documentation on Developing Packages
+## Build and Install from a source package
 
-The reference documentation on creating R packages is:
-https://cran.r-project.org/doc/manuals/R-exts.html#Creating-R-packages.
+Or you can use the **install.packages** function in R.  If there exists a source package with a newer version than the most recent binary package on the EOL R repository, the **install.packages** function in R will ask if you want to build from the source package:
+
+    R --vanilla
+    
