@@ -8,7 +8,7 @@ Xcode contains the C and C++ development environment for Mac.  It is available f
 
 ## Install/Upgrade XQuartz
 
-R recommends: "Always re-install XQuartz when upgrading your macOS to a new major version."  https://www.xquartz.org/
+XQuartz provides the X.Org X Window System for OS X.  R recommends: "Always re-install XQuartz when upgrading your macOS to a new major version."  https://www.xquartz.org/
 
 ## Install Necessary R packages
 
