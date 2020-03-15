@@ -22,7 +22,7 @@ If you want the packages to be available to all users on RedHat or Debian, creat
 
 ## Installing EOL R packages
 
-Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done from the command-line, from the R application on Macs or with RStudio.
+Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done as shown below, from the command-line, from the R application on Macs or with RStudio.
 
 ### Binary Packages on macOS
 
