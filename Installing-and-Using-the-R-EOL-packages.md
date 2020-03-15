@@ -44,7 +44,7 @@ On a multi-user server system, install the packages for all users, in the site l
 
 ### Build and Install binary packages on Mac
 
-If a Mac binary package us an older version than the currently available source package, **install.packages** will try to build and install the source packages.  To force a binary install on a Mac, add a type="binary" option to **install.packages**:
+If there is a newer version of a source package on the EOL R repository than the most recent binary package, **install.packages** will ask if you want to upload, build and install the source package.  To force a binary install on a Mac, enter "no" or add a type="binary" option to **install.packages**:
 
     install.packages(c("eolts","eolsonde","isfs"), type="binary")
 
