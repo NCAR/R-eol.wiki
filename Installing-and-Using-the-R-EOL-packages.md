@@ -84,7 +84,7 @@ To update the R-eol packages on your system:
     R --vanilla
     update.packages(repos="https://archive.eol.ucar.edu/software/R")
 
-# eolsonde and GeographicLib
+# Geoid Models for GeographicLib and eolsonde
 
 The eolsonde package uses the GeographicLib software to compute altitudes above the geoid.
 
