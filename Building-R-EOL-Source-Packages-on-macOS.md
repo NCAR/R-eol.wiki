@@ -2,12 +2,10 @@
 
 Install or update to the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
-## Install/Update XQuartz
+## Install/Update Xcode
 
-XQuartz provides the X.Org X Window System for macOS.  Download it from https://www.xquartz.org/.
+Xcode contains the C and C++ development environment for Mac.  It is available from the "App Store..." under the main Apple menu.
 
-As recommended on the R download page: "Always re-install XQuartz when upgrading your macOS to a new major version."  
-## Install Necessary R packages
 
 Then, from R, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
 
