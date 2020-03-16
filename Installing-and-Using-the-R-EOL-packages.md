@@ -1,7 +1,9 @@
 
 # Installing R-eol packages
 
-## Required Linux Software Development Packages
+## Setting Up for Installs
+
+### Linux
 
 On Linux systems, installing R packages requires compiling C and C++ code from source. In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**.
 
@@ -20,17 +22,17 @@ If you want the packages to be available to all users on RedHat or Debian, creat
     sudo mkdir -p /usr/local/lib/R/site-library
     sudo chown $USER /usr/local/lib/R/site-library
 
-## Installing EOL R packages
-
-Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done as shown below, from the command-line, from the R application on Macs or with RStudio.
-
-### Binary Packages on macOS
+### macOS
 
 Up-to-date binary R packages for macOS **_may_** be available for your version of R and macOS on the EOL R repository. These binary packages don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system.
 
 However, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac may lag behind the source versions as changes are made.
 
 On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version, you can install the binary.  If not, you will have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
+
+## Installing EOL R packages
+
+Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done as shown below, from the command-line, from the R application on Macs or with RStudio.
 
 ### Build and Install source packages on Linux or Mac
 
