@@ -43,7 +43,7 @@ Edit the brew recipe, to add `", -DGEOGRAPHICLIB_LIB_TYPE=BOTH"` to the cmake co
 
 The cmake command should look like:
 
-    system "cmake", "..", "-DCMAKE_OSX_SYSROOT=#{MacOS.sdk_path}", *std_cmake_args, "-DGEOGRAPHICLIB_LIB_TYPE=BOTH"
+    system "cmake", "..", "-DCMAKE_OSX_SYSROOT=#{MacOS.sdk_path}", "-DGEOGRAPHICLIB_LIB_TYPE=BOTH", *std_cmake_args
 
 Then rebuild:
 
