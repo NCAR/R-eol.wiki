@@ -35,6 +35,20 @@ Then, in a terminal window:
     brew install autoconf
     brew install automake
 
+### Tweak to GeographicLib to Build Static Library
+
+Edit the brew recipe, to add `", -DGEOGRAPHICLIB_LIB_TYPE=BOTH"` to the cmake command:
+
+    brew edit geographiclib
+
+The cmake command should look like:
+
+    system "cmake", "..", "-DCMAKE_OSX_SYSROOT=#{MacOS.sdk_path}", *std_cmake_args, "-DGEOGRAPHICLIB_LIB_TYPE=BOTH"
+
+Then rebuild:
+
+    brew reinstall -s geographiclib
+
 ## pdflatex (not critical)
 
 Building PDF documentation, requires the pdflatex command, which is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
