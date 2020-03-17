@@ -19,10 +19,6 @@ These packages, labeled El Capitan, 10.11, work on macOS versions up to and incl
 
 http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
 
-Old macOS:
-
-http://archive.eol.ucar.edu/software/R/bin/macosx/mavericks/contrib/3.3/PACKAGES
-
 ### Binary Packages for Windows
 Very much out-of-date, but could be updated if there is demand.
 
