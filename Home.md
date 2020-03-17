@@ -6,7 +6,7 @@ This git repository contains code for the R packages **eolts**, **eolsonde**, an
 
 ## EOL R Repository
 
-These packages are available on the EOL R repository, **https://archive.eol.ucar.edu/software/R**. Source versions of the packages are available for Linux and Mac, and binary version for Macs. 
+These packages are available on the EOL R repository, `https://archive.eol.ucar.edu/software/R`. Source versions of the packages are available for Linux and Mac, and binary version for Macs. 
 
 Due to security restrictions, a browser cannot list the contents of the EOL R repository but you can view what packages are available, by entering the exact URL of a PACKAGES file, as follows.
 
