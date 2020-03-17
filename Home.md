@@ -2,7 +2,7 @@ This git repository contains code for the R packages **eolts**, **eolsonde**, an
 
 * eolts: Support for reading, writing, manipulating and plotting time series.
 * eolsonde: Support for reading, writing, manipulating and plotting soundings.
-* isfs: Manipulations and derivations of meteorological quantities used by the NCAR EOL Integrated Surface Flux System (ISFS).
+* isfs: Manipulations and derivations of meteorological quantities. Used by the NCAR EOL Integrated Surface Flux System (ISFS).
 
 ## EOL R Repository
 
@@ -15,11 +15,13 @@ Due to security restrictions, a browser cannot list the contents of the EOL R re
 http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 ### Binary Packages for macOS
 
-http://archive.eol.ucar.edu/software/R/bin/macosx/mavericks/contrib/3.3/PACKAGES
-
-These packages for El Capitan, 10.11 work on macOS versions up to and including Catalina, 10.15:
+These packages, labeled El Capitan, 10.11, work on macOS versions up to and including Catalina, 10.15:
 
 http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
+
+Old macOS:
+
+http://archive.eol.ucar.edu/software/R/bin/macosx/mavericks/contrib/3.3/PACKAGES
 
 ### Binary Packages for Windows
 Very much out-of-date, but could be updated if there is demand.
