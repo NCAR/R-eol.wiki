@@ -1,1 +1,1 @@
-test
+https://github.com/NCAR/R-eol/wiki/[Installing and Using the R-eol packages](Installing-and-Using-the-R-EOL-packages)
