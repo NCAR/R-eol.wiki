@@ -17,7 +17,7 @@ http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 
 http://archive.eol.ucar.edu/software/R/bin/macosx/mavericks/contrib/3.3/PACKAGES
 
-These packages for El Capitan, 10.11 works on macOS versions up to and including Catalina, 10.15:
+These packages for El Capitan, 10.11 work on macOS versions up to and including Catalina, 10.15:
 
 http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
 
