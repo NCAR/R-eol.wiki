@@ -38,7 +38,7 @@ If you plan to use the **x11** or **tcltk** graphics devices you should also ins
 
 ## Installing EOL R packages
 
-Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, **https://archive.eol.ucar.edu/software/R**.  This can be done as shown below, from the command-line, from the R application on Macs or with RStudio.
+Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, `https://archive.eol.ucar.edu/software/R`.  This can be done as shown below, from the command-line, from the R application on Macs or with RStudio.
 
 ### Build and Install source packages on Linux or Mac
 
