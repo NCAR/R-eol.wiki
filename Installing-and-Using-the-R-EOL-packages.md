@@ -24,7 +24,7 @@ If you want the packages to be available to all users on RedHat or Debian, creat
 
 ### macOS
 
-Up-to-date [binary R packages for macOS](wiki#binary-packages-for-macos) **_may_** be available for your version of R and macOS on the EOL R repository. These binary packages don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system.
+Up-to-date [binary R packages for macOS](#binary-packages-for-macos) **_may_** be available for your version of R and macOS on the EOL R repository. These binary packages don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system.
 
 However, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac may lag behind the source versions as changes are made.
 
