@@ -29,7 +29,7 @@ Up-to-date [binary R packages for macOS](../wiki#binary-packages-for-macos) **_m
 
 However, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac may lag behind the source versions as changes are made.
 
-On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version, you can install the binary.  If not, you will have to build them from source. See [Building-R-EOL-source-packages-on-MacOSX](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
+On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version, you can install the binary.  If not, you will have to build them from source. See [Building-R-EOL-source-packages-on-macOS](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
 
 #### Optional XQuartz on macOS
 
