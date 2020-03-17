@@ -15,7 +15,7 @@ Due to security restrictions, a browser cannot list the contents of the EOL R re
 http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 ### Binary Packages for macOS
 
-These packages, labeled El Capitan, 10.11, work on macOS versions up to and including Catalina, 10.15, with R 3.6:
+These packages, labeled El Capitan, 10.11, work on macOS versions through Catalina, 10.15, with R 3.6:
 
 http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
 
