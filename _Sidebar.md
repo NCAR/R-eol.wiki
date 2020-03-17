@@ -1,1 +1,2 @@
 * [Installing and Using the R-eol packages](Installing-and-Using-the-R-EOL-packages)
+* [Building R-eol Source Packages on macOS](Building-R-EOL-Source-Packages-on-macOS)
