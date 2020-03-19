@@ -33,7 +33,7 @@ On a Mac, the **install.packages** function will check the versions of the most 
 
 #### Optional XQuartz on macOS
 
-If you plan to use the **x11** or **tcltk** graphics devices you should also install XQuartz, which provides the X.Org X Window System for macOS.  You probably don't need it, since the **quartz** native graphics device is probably sufficient. If you want XQuartz, download it from **https://www.xquartz.org/**, and as recommended on the R download page: "Always re-install XQuartz when upgrading your macOS to a new major version."  
+If you plan to use the **x11** or **tcltk** graphics devices you should also install XQuartz, which provides the X.Org X Window System for macOS.  You should only need XQuartz if you are running R on macOS and displaying on a Unix system. If you want XQuartz, download it from **https://www.xquartz.org/**, and as recommended on the R download page: "Always re-install XQuartz when upgrading your macOS to a new major version."  
 
 ## Install Other R Packages Used by R-eol
     R --vanilla
