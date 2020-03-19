@@ -11,7 +11,7 @@ These packages are available on the EOL R repository, `https://archive.eol.ucar.
 Due to security restrictions, a browser cannot list the contents of the EOL R repository but you can view what packages are available, by entering the exact URL of a PACKAGES file, as follows.
 
 ### Current Source Packages
-These packages are automatically generated after a commit to the master branch on the github repository, after about an hour.
+Source packages are automatically generated after a commit to the master branch on the github repository, after about an hour.
 
 http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 ### Binary Packages for macOS
