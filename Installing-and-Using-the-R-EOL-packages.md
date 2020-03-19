@@ -1,6 +1,6 @@
 # Installing R-eol packages
 
-## Set Up
+## Initial Setup
 
 ### Linux
 
