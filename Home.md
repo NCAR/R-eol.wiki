@@ -16,7 +16,7 @@ Source packages are automatically generated after a commit to the master branch 
 http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 ### Binary Packages for macOS
 
-These packages, labeled El Capitan, 10.11, work on macOS versions through Catalina, 10.15, with R 3.6. Currently the automated build of macOS binary packages is not operational. These packages are manually updated, most likely after a significant commit to git.
+These packages, labeled El Capitan, 10.11, work on macOS versions through Catalina, 10.15, with R 3.6. Currently an automated build of macOS binary packages is not working. Instead, these packages are manually updated, most likely after a significant commit to git.
 
 http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
 
