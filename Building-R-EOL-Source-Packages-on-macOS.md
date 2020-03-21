@@ -6,14 +6,6 @@ Install or update to the latest version of R, from https://cran.r-project.org/bi
 
 Xcode contains the C and C++ development environment for Mac.  It is available from the "App Store..." under the main Apple menu.
 
-## Install/Update other R packages
-
-Then, from R, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
-
-    R --vanilla
-    options(repos=c("http://cran.us.r-project.org"))
-    install.packages(c("splusTimeDate","gWidgets2","splusTimeSeries", "quantreg", "maps", "Rcpp", "RUnit"))
-
 ## Software Development Packages
 
 In order to build the **eolts**, **isfs** and **eolsonde** packages from source on a Mac you need to install some software development packages. **homebrew** is a tool for installing development packages on a Mac.
@@ -46,9 +38,17 @@ Then rebuild:
 
 ## pdflatex (not critical)
 
-Building PDF documentation, requires the pdflatex command, which is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
+Building package documentation in PDF form requires the pdflatex command, which is available in BasicTeX.pkg from https://www.tug.org/mactex/.  pdflatex is installed to `/Library/TeX/texbin/pdflatex`.
 
-## Build and Install from a source package on the EOL R Repository
+## Install/Update other R packages
+
+Then, from R, install or update the R packages used by **eolts**, **isfs** and **eolsonde**:
+
+    R --vanilla
+    options(repos=c("http://cran.us.r-project.org"))
+    install.packages(c("splusTimeDate","gWidgets2","splusTimeSeries", "quantreg", "maps", "Rcpp", "RUnit"))
+
+## Build and Install an R-eol Source Package
 
 If a source package exists on the EOL R repository with a newer version than the most recent macOS binary package, the **install.packages** function will, by default, ask if you want to build from the source package. Or you can add a **type="source"** option to force a build from source:
 
