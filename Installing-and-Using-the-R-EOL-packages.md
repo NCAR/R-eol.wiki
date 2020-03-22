@@ -67,6 +67,13 @@ From the Mac R application, under **Packages & Data** -> **Package Installer**, 
 ### Rstudio
 In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Updates**.
 
+# Updating
+
+To update the R-eol packages on your system:
+
+    R --vanilla
+    update.packages(repos="https://archive.eol.ucar.edu/software/R")
+
 # Using isfs R package
         
 Here is an example of reading and plotting ISFS NetCDF data. This assumes you have downloaded one or more sets of ISFS NetCDF files to sub-directories of _/mydata/VERTEX/netcdf_. Change the arguments to _find_datasets_ to fit your data directory layout. 
@@ -95,13 +102,6 @@ The dataset name, _noqc_instrument_ in this example, matches the value of the gl
     summary(x)
     # exit R
     q()
-
-# Updating
-
-To update the R-eol packages on your system:
-
-    R --vanilla
-    update.packages(repos="https://archive.eol.ucar.edu/software/R")
 
 # Geoid Models for GeographicLib and eolsonde
 
