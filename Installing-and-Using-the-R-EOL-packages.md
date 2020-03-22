@@ -117,7 +117,7 @@ If you want to use the geoid_height function in eolsonde, you need one or more g
 
 # Some useful commands in .Rprofile
 
-When R starts, it searches for an `.Rprofile` file to be sourced. If `.Rprofile` doesn't exist on the current directory, R looks for `$HOME/.Rprofile`.  Doing a `setwd("~")` in a .Rprofile will cause the `$HOME/.Rdata` to be loaded, which may help keep your R data in one place.
+When R starts, it searches for an `.Rprofile` file to be sourced. If `.Rprofile` doesn't exist on the current directory, R looks for `$HOME/.Rprofile`.  Doing a `setwd("~")` in a .Rprofile will cause the `$HOME/.Rdata` to be loaded, which may help keep your R data in one place. Do `? .Rprofile` in R for more info.
 
     local({
         if (interactive()) {
