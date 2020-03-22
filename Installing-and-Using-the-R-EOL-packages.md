@@ -115,3 +115,16 @@ If you want to use the geoid_height function in eolsonde, you need one or more g
     tar xjf ~/Downloads/egm96-5.tar.bz2
     tar xjf ~/Downloads/egm2008-1.tar.bz2
 
+# Some useful commands in .Rprofile
+
+When R starts, it searches for an `.Rprofile` file to be sourced. If `.Rprofile` doesn't exist on the current directory, R looks for `$HOME/.Rprofile`.  Doing a `setwd("~")` in a .Rprofile will cause the `$HOME/.Rdata` to be loaded, which may help keep your R data in one place.
+
+    local({
+        if (interactive()) {
+            # Provide prompt to start browser() on an error
+            # options(error=utils::recover, help_type="html")
+            options(error=utils::recover)
+            setwd("~")
+            if (Sys.getenv("R_GUI_APP_VERSION") == "") utils::loadhistory()
+        }
+    })
