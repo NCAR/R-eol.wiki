@@ -1,4 +1,4 @@
-This git repository contains code for the R packages **eolts**, **eolsonde**, and **isfs**. These packages are developed and used for data analysis at the [National Center for Atmospheric Research](https://ncar.ucar.edu/), [Earth Observing Laboratory](https://www.eol.ucar.edu/).
+This git repository contains code for the R packages **eolts**, **eolsonde**, and **isfs**. These packages are developed and used for data analysis at the [Earth Observing Laboratory](https://www.eol.ucar.edu/) of the [National Center for Atmospheric Research](https://ncar.ucar.edu/).
 
 * eolts: Support for reading, writing, manipulating and plotting time series.
 * eolsonde: Support for reading, writing, manipulating and plotting soundings.
