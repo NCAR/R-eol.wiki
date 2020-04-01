@@ -2,7 +2,7 @@ This git repository contains code for the R packages **eolts**, **eolsonde**, an
 
 * eolts: Support for reading, writing, manipulating and plotting time series.
 * eolsonde: Support for reading, writing, manipulating and plotting soundings.
-* isfs: Manipulations and derivations of meteorological quantities. Used by the NCAR EOL Integrated Surface Flux System (ISFS).
+* isfs: Manipulations and derivations of meteorological quantities. Used by the NCAR EOL [Integrated Surface Flux System (ISFS)](https://www.eol.ucar.edu/node/152).
 
 ## Getting Started in R
 
