@@ -23,7 +23,7 @@ If you want the packages to be available to all users on RedHat or Debian, creat
 
 ### macOS
 
-Install R, from https://cran.r-project.org/bin/macosx/. If you plan to use the pre-built R-eol binary packages, install the version of R shown for the latest packages, at [macOS binary packages](../../R-eol/wiki#binary-packages-for-macos).
+Install R, from https://cran.r-project.org/bin/macosx/. If you plan to use the pre-built R-eol binary packages, install the version of R shown in the path to the PACKAGES file at [macOS binary packages](../../R-eol/wiki#binary-packages-for-macos).
 
 The binary packages don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system.
 
