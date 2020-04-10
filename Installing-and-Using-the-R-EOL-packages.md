@@ -6,7 +6,7 @@
 
 On Linux systems, installing R packages requires compiling C and C++ code from source. In addition you'll need development packages for the following libraries: **fftw**, **netcdf**, **GeographicLib** and **udunits2**.
 
-On RedHat systems use yum, or dnf:
+On RedHat systems use yum, or dnf, to install R and development packages:
 
     sudo yum groupinstall "Development Tools"
     sudo yum install R netcdf-devel udunits2-devel fftw-devel GeographicLib-devel
