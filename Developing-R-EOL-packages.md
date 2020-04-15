@@ -20,7 +20,7 @@ A git clone of R-eol will have the following layout:
           * `data`: data files used in RUnit tests
 
 ## Build Script
-The `build.sh` script does the following to build and optionally test a package:
+`build.sh` does the following to build and optionally test a package:
 
 1. Runs `git describe` to determine the version number of the package
 1. Writes the version to the `DESCRIPTION` file for the package
