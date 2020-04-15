@@ -27,7 +27,7 @@ A `build.sh` script is provided in the `packages` directory, which does the foll
 1. Optionally runs `R CMD check` on the source tar file, which compiles it (again) and runs the complete suite of R checks and tests, including the `unitTests`.
 1. Optionally runs the `unitTests`, via the `runTests()` function for the package.
 
-`build.sh` installs the binary packages on `.Library.site[1]` (or for Macs on `.Library[1]`). These locations are set from the environment variables in `$R_HOME/etc/Renviron`.  Run `R RHOME` to see the value of `$R_HOME`. Do  `R --vanilla --slave -e 'cat(.Library.site[1])'` to see the library destination. On Linux installations it is typically `/usr/local/lib/R/site-library`. This directory must exist and you must have write permission.
+`build.sh` installs the binary packages on `.Library.site[1]` (or for Macs on `.Library[1]`). These locations are set from the environment variables in `$R_HOME/etc/Renviron`.  Run `R RHOME` to see the value of `$R_HOME`. Do  `R --vanilla --slave -e 'cat(.Library.site[1],"\n")'` to see the library destination. On Linux installations it is typically `/usr/local/lib/R/site-library`. This directory must exist and you must have write permission.
 
 ## Development Cycle
 A development cycle typically consists of the following:
@@ -44,7 +44,15 @@ When your modifications are satisfactory, commit them to the master branch on gi
 
 ### Running Tests Interactively
 
-The tests of a package consist of all functions with names starting with "test", in files of the form "runit*.R", in the directory `pkg/inst/unitTests`, where pkg is the package name: eolts, isfs or eolsonde.  These tests are run with `build -c`, which does a `R CMD check` on the package source.  They can also be run interactively from an R session:
+The tests of a package consist of all functions with names starting with "test", in files of the form "runit*.R", in the following directories, where "*" is the package name: eolts, isfs or eolsonde:
+
+    * In a git clone of R-eol:  packages/*/inst/unitTests`
+    * In the currently installed packages, $lib/*/unitTests
+
+Where, on Linux, $lib is `R --vanilla --slave -e 'cat(.Library.site[1],"\n")'`, typically `/usr/local/lib/R`, and on macOS, `R --vanilla --slave -e 'cat(.Library,"\n")'`, typically `/Library/Frameworks/R.framework/Resources/library`.
+
+
+These tests are run with `build -c`, which does a `R CMD check` on the package source.  They can also be run interactively from an R session:
 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
