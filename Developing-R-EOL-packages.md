@@ -42,6 +42,11 @@ A development cycle typically consists of the following:
 
 When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES.
 
+### Running Tests Interactively
+
+    runTests("eolts")      # or "isfs" or "eolsonde"
+    tests <- runTestSuite(testSuite)
+    
 ### Debugging the configure step
 
 If you get errors when installing a package from source form, such as a header file or library not found, or claiming that the compiler can't create executables, then run ./configure by hand, and look at config.log. For example: 
