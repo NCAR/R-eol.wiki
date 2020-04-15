@@ -1,9 +1,9 @@
 ## R Documentation
-To get up-to-speed on R development, the following are a good place to start:
+Documentation on R package development can be found at:
 
 * https://www.r-project.org/
-* https://cran.r-project.org/doc/manuals/r-release/R-exts.pdf
-* https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
+* building packages: https://cran.r-project.org/doc/manuals/r-release/R-exts.pdf
+* C/C++ interface (advanced): https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
 
 ## Source Directory Structure
 A git clone of R-eol will have the following layout:
