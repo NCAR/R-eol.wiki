@@ -29,17 +29,15 @@ A `build.sh` script is provided in the `packages` directory, which does the foll
 
 ### Package Installation
 
-On Linux, `build.sh` installs the binary packages to the site library, and on macOS the packages are installed to the main R library. 
-
-On Linux, the site library is specified by `R_LIBS_SITE` in `$(R RHOME)/etc/Renviron`:
+On Linux, `build.sh` installs the binary packages to the first site library, which is specified by `R_LIBS_SITE` in `$(R RHOME)/etc/Renviron`:
 
     grep SITE $(R RHOME)/etc/Renviron
 
-which is typically:
+and is typically:
 
     /usr/local/lib/R/site-library
 
-On macOS, the main R library directory is `$(R RHOME)/library` which is typically
+On macOS, the packages are installed to the main R library, `$(R RHOME)/library`, which is typically
 
     /Library/Frameworks/R.framework/Resources/library
 
