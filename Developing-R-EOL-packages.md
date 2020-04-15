@@ -7,7 +7,7 @@ To get up-to-speed on R development, the following are a good place to start:
 
 ## Source Directory Structure
 A git clone of R-eol will have the following layout:
-* packages
+* `packages`
   * `build.sh`
   * `eolts`, `isfs`, `eolsonde`
     * `R`: source code
