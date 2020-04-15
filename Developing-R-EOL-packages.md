@@ -44,6 +44,8 @@ When your modifications are satisfactory, commit them to the master branch on gi
 
 ### Running Tests Interactively
 
+The tests of a package consist of all functions with names starting with "test", in files of the form "runit*.R", in the directory `pkg/inst/unitTests`, where pkg is the package name: eolts, isfs or eolsonde.  These tests are run with `build -c`, which does a `R CMD check` on the package source.  They can also be run interactively from an R session:
+
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
     
