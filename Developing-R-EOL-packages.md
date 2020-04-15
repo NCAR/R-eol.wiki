@@ -44,7 +44,7 @@ On macOS, the packages are installed to the main R library, `$(R RHOME)/library`
 In R, the libraries are contained in the following variables:
 
     .Library.site[1]
-    .Library[1]`
+    .Library[1]
 
 The package installation directory must exist and you must have write permission.
 
