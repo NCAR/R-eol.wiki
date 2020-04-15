@@ -73,7 +73,7 @@ The tests of a package consist of all functions with names starting with "test",
 
 Where $lib is the R library containing the packages, as described above.
 
-These tests are run with `build -c`, which does a `R CMD check` on the package source.  They can also be run interactively from an R session:
+These tests are run with `build.sh -c`, which does a `R CMD check` on the package source.  They can also be run interactively from an R session:
 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
