@@ -5,19 +5,22 @@ To get up-to-speed on R development, the following are a good place to start:
 * https://cran.r-project.org/doc/manuals/r-release/R-exts.pdf
 * https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
 
-## Package Directory Structure
-The directories of each of the packages have the following layout:
-* `R`: source code
-* `src`: C and C++ source code
-* `man`: help file documentation
-* `tests`: all .R files in this directory are run by `R CMD check`. For these packages there is only the file `doRUnit.R`, which uses the RUnit package to run tests in `inst/unitTests/runTests.R`.
-* `inst`
-  * `include`: C/C++ header files for linking from other packages, as specified by the `LinkingTo` parameter in a package `DESCRIPTION` file.
-  * `unitTests`: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
-     * `data`: data files used in RUnit tests
+## Source Directory Structure
+A git clone of R-eol will have the following layout:
+* packages
+  * `build.sh`
+  * `eolts`, `isfs`, `eolsonde`
+    * `R`: source code
+    * `src`: C and C++ source code
+    * `man`: help file documentation
+    * `tests`: all .R files in this directory are run by `R CMD check`. For these packages there is only the file `doRUnit.R`, which uses the RUnit package to run tests in `inst/unitTests/runTests.R`.
+    * `inst`
+      * `include`: C/C++ header files for linking from other packages, as specified by the `LinkingTo` parameter in a package `DESCRIPTION` file.
+      * `unitTests`: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
+          * `data`: data files used in RUnit tests
 
 ## Build Script
-A `build.sh` script is provided in the `packages` directory, which does the following to build and optionally test a package:
+The `build.sh` script does the following to build and optionally test a package:
 
 1. Runs `git describe` to determine the version number of the package
 1. Writes the version to the `DESCRIPTION` file for the package
