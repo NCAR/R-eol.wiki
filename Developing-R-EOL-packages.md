@@ -56,8 +56,10 @@ A development cycle typically consists of the following:
 
 1. Update code, documentation, or the build infrastructure
 1. `cd packages; ./build.sh [-e] [-s] [-i]`
-    * `-e`: build eolts, `-s`: build eolsonde, `-i`: build isfs
-1. Fix compile/run errors, repeat.
+    * `-e`: build eolts
+    * `-s`: build eolsonde
+    * `-i`: build isfs
+1. Fix build and compile errors, repeat.
 1. Run checks and tests: `./build.sh [-c] [-t] [-e] [-s] [-i]`
     * `-c`: run `R CMD check` to check and test packages, including the `unitTests`.
     * `-t`: run only the `unitTests` for a package. This also gives more verbose output for the `unitTests` than `-c`.
