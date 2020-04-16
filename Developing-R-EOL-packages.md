@@ -18,7 +18,7 @@ A git clone of R-eol will have the following layout:
       * `include`: C/C++ header files for linking from other packages, as specified by the `LinkingTo` parameter in a package `DESCRIPTION` file.
       * `unitTests`: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
           * `data`: data files used in RUnit tests
-
+  * `scripts`: scripts used by jenkins CI server
 ## Build Script
 `build.sh` has the following options:
 
