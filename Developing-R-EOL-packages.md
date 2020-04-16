@@ -67,16 +67,16 @@ A development cycle typically consists of the following:
 
 When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES.
 
-### Running Tests Interactively
+### Tests
 
-With the `-c` and `-t` options, `build.sh` will do a `R CMD check` after building the package. The tests consist of all functions with names starting with "test", in files of the form "runit*.R", in the directories `packages/*/inst/unitTests` where "*" is the package name: eolts, isfs or eolsonde.
+With the `-c` and `-t` options, `build.sh` will do a `R CMD check` after building the package. The tests consist of all functions with names starting with `test`, in files of the form `runit*.R`, in the directories `packages/*/inst/unitTests` where `*` is the package name: eolts, isfs or eolsonde.
 
 The tests can also be run interactively from an installed package:
 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
     
-For an installed package the "runit.R" files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, as discussed above.
+For an installed package the `runit*.R` files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, as discussed above.
 
 ### Debugging the configure step
 
