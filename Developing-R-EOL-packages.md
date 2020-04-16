@@ -25,10 +25,10 @@ A git clone of R-eol will have the following layout:
 1. Runs `git describe` to determine the version number of the package
 1. Writes the version to the `DESCRIPTION` file for the package
 1. Runs `autoreconf` to generate `configure` from `configure.ac`.
-1. `R CMD build` to create the package source tar.gz file
-1. `R CMD INSTALL` to compile the source and install it in an R site library (see below)
-1. Optionally runs `R CMD check` on the source tar file, which compiles it (again) and runs the complete suite of R checks and tests, including the `unitTests`.
-1. Optionally runs the `unitTests`, via the `runTests()` function for the package.
+1. Does `R CMD build` to create the package source tar.gz file
+1. Does `R CMD INSTALL` to compile the source and install it in an R site library (see below)
+1. With `-c`, runs `R CMD check` on the source tar file, which compiles it (again) and runs the complete suite of R checks and tests, including the `unitTests`.
+1. With `-t`, runs the `unitTests`, via the `runTests("packagename")` function.
 
 ### Package Installation
 
@@ -69,9 +69,9 @@ When your modifications are satisfactory, commit them to the master branch on gi
 
 ### Tests
 
-With the `-c` and `-t` options, `build.sh` will do a `R CMD check` after building the package. The tests consist of all functions with names starting with `test`, in files of the form `runit*.R`, in the directories `packages/*/inst/unitTests` where `*` is the package name: eolts, isfs or eolsonde.
+The tests consist of all functions with names starting with `test`, in files of the form `runit*.R`, in the directories `packages/*/inst/unitTests` where `*` is the package name: eolts, isfs or eolsonde.
 
-The tests can also be run interactively from an installed package:
+In addition to using the `-c` or `-t` options to `build.sh`, the tests can also be run interactively from an installed package:
 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
