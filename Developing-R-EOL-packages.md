@@ -83,9 +83,10 @@ For an installed package, the `runit*.R` files are found in the `unitTests` dire
 
 ### Debugging the configure step
 
-If you get errors when installing a package from source form, such as a header file or library not found, or claiming that the compiler can't create executables, then run ./configure by hand, and look at config.log. For example: 
+If you get errors when installing a package from source form, such as a header file or library not found, or claiming that the compiler can't create executables, then run autoreconf and ./configure by hand, and look at config.log. For example: 
 
     cd R-eol/packages/eolts
+    autoreconf
     ./configure
     more config.log
 
