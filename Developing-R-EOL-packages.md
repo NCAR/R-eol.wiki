@@ -34,7 +34,7 @@ For each package, specified with -e, -s or -i, `build.sh`:
 1. Writes the version to the `DESCRIPTION` file for the package
 1. Runs `autoreconf` to generate `configure` from `configure.ac`.
 1. Does `R CMD build` to create the package source tar.gz file
-1. Does `R CMD INSTALL` to compile the source and install it in an R site library (see below)
+1. Does `R CMD INSTALL` to compile the source and install it to a location described below.
 1. With `-c`, runs `R CMD check` on the source tar file, which compiles it (again) and runs the complete suite of R checks and tests, including the `unitTests`.
 1. With `-t`, runs the `unitTests`, via the `runTests("packagename")` function.
 
