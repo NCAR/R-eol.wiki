@@ -20,7 +20,15 @@ A git clone of R-eol will have the following layout:
           * `data`: data files used in RUnit tests
 
 ## Build Script
-`build.sh  [-c] [-t] [-e] [-s] [-i]` does the following to build and optionally test a package:
+`build.sh` has the following options:
+
+ * `-e`: build eolts
+ * `-s`: build eolsonde
+ * `-i`: build isfs
+ * `-c`: check and test packages, including the `unitTests`.
+ * `-t`: run only the `unitTests` for a package. This also gives more verbose output for the tests than `-c`.
+
+For each package, specified with -e, -s or -i, `build.sh`:
 
 1. Runs `git describe` to determine the version number of the package
 1. Writes the version to the `DESCRIPTION` file for the package
@@ -55,28 +63,23 @@ The package installation directory must exist and you must have write permission
 A development cycle typically consists of the following:
 
 1. `cd packages`
-1. Update code, documentation, or the build infrastructure
-1. Run `./build.sh` passing one or more -e, -s or -i options:
-    * `-e`: build eolts
-    * `-s`: build eolsonde
-    * `-i`: build isfs
+1. Update code, documentation, or the build infrastructure.
+1. Run `./build.sh` passing one or more -e, -s or -i options.
 1. Fix build and compile errors, repeat.
-1. Run checks and tests, adding -c or -t options to -e, -s or -i:
-    * `-c`: run `R CMD check` to check and test packages, including the `unitTests`.
-    * `-t`: run only the `unitTests` for a package. This also gives more verbose output for the `unitTests` than `-c`.
+1. Run checks and tests, adding -c or -t options to -e, -s or -i.
 
 When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES.
 
 ### Running and Developing Tests
 
-The tests consist of all functions with names starting with `test`, in files of the form `runit*.R`, in the directories `packages/*/inst/unitTests` where `*` is the package name: eolts, isfs or eolsonde.
+The unit tests consist of all functions with names starting with `test`, in files of the form `runit*.R`, in the directories `packages/*/inst/unitTests` where `*` is the package name: eolts, isfs or eolsonde.
 
 In addition to using the `-c` or `-t` options to `build.sh`, the tests can also be run interactively from an installed package:
 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
     
-For an installed package the `runit*.R` files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, either `.Library.site[1]` or `.Library[1]`, as discussed above.
+For an installed package, the `runit*.R` files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, either `.Library.site[1]` or `.Library[1]`, as discussed above.
 
 ### Debugging the configure step
 
