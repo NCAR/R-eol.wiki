@@ -8,7 +8,7 @@ Documentation on R package development can be found at:
 ## Source Directory Structure
 A git clone of R-eol will have the following layout:
 * `packages`
-  * `build.sh`
+  * `build.sh`: script to build, install and test packages
   * `eolts`, `isfs`, `eolsonde`
     * `R`: source code
     * `src`: C and C++ source code
