@@ -76,7 +76,7 @@ The tests can also be run interactively from an installed package:
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
     
-For an installed package the `runit*.R` files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, as discussed above.
+For an installed package the `runit*.R` files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, either `.Library.site[1]` or `.Library[1]`, as discussed above.
 
 ### Debugging the configure step
 
