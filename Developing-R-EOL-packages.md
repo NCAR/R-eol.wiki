@@ -26,7 +26,7 @@ A git clone of R-eol will have the following layout:
  * `-s`: build eolsonde
  * `-i`: build isfs
  * `-c`: check and test packages, including the `unitTests`.
- * `-t`: run only the `unitTests` for a package. This also gives more verbose output for the tests than `-c`.
+ * `-t`: run only the `unitTests` for a package, rather than a full check.
 
 For each package, specified with -e, -s or -i, `build.sh`:
 
