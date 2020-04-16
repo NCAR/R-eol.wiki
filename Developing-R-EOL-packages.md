@@ -67,7 +67,7 @@ A development cycle typically consists of the following:
 
 When your modifications are satisfactory, commit them to the master branch on github.  The jenkins CI server will then pull them from github, build and test them, and, if successful, install them on the EOL R repo, at https://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES.
 
-### Tests
+### Running and Developing Tests
 
 The tests consist of all functions with names starting with `test`, in files of the form `runit*.R`, in the directories `packages/*/inst/unitTests` where `*` is the package name: eolts, isfs or eolsonde.
 
