@@ -20,7 +20,7 @@ A git clone of R-eol will have the following layout:
           * `data`: data files used in RUnit tests
 
 ## Build Script
-`build.sh` does the following to build and optionally test a package:
+`build.sh  [-c] [-t] [-e] [-s] [-i]` does the following to build and optionally test a package:
 
 1. Runs `git describe` to determine the version number of the package
 1. Writes the version to the `DESCRIPTION` file for the package
@@ -54,13 +54,14 @@ The package installation directory must exist and you must have write permission
 ## Development Cycle
 A development cycle typically consists of the following:
 
+1. `cd packages`
 1. Update code, documentation, or the build infrastructure
-1. `cd packages; ./build.sh [-e] [-s] [-i]`
+1. Run `./build.sh` passing one or more -e, -s or -i options:
     * `-e`: build eolts
     * `-s`: build eolsonde
     * `-i`: build isfs
 1. Fix build and compile errors, repeat.
-1. Run checks and tests: `./build.sh [-c] [-t] [-e] [-s] [-i]`
+1. Run checks and tests, adding -c or -t options to -e, -s or -i:
     * `-c`: run `R CMD check` to check and test packages, including the `unitTests`.
     * `-t`: run only the `unitTests` for a package. This also gives more verbose output for the `unitTests` than `-c`.
 
@@ -68,18 +69,15 @@ When your modifications are satisfactory, commit them to the master branch on gi
 
 ### Running Tests Interactively
 
-The tests of a package consist of all functions with names starting with "test", in files of the form "runit*.R", in the following directories, where "*" is the package name: eolts, isfs or eolsonde:
+With the `-c` and `-t` options, `build.sh` will do a `R CMD check` after building the package. The tests consist of all functions with names starting with "test", in files of the form "runit*.R", in the directories `packages/*/inst/unitTests` where "*" is the package name: eolts, isfs or eolsonde.
 
-    * In a git clone of R-eol:  packages/*/inst/unitTests`
-    * In the currently installed packages, $lib/*/unitTests
-
-Where $lib is the R library containing the packages, as described above.
-
-These tests are run with `build.sh -c`, which does a `R CMD check` on the package source.  They can also be run interactively from an R session:
+The tests can also be run interactively from an installed package:
 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
     
+For an installed package the "runit.R" files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, as discussed above.
+
 ### Debugging the configure step
 
 If you get errors when installing a package from source form, such as a header file or library not found, or claiming that the compiler can't create executables, then run ./configure by hand, and look at config.log. For example: 
