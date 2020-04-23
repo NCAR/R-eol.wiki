@@ -79,7 +79,7 @@ In addition to using the `-c` or `-t` options to `build.sh`, the tests can also 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
     
-For an installed package, the `runit*.R` files are found in the `unitTests` directory, at `$lib/*/unitTests`, where $lib is where the packages are installed, either `.Library.site[1]` or `.Library[1]`, as discussed above.
+For an installed package, the `runit*.R` files are found in the `unitTests` directory, at `$rlib/*/unitTests`, where `$rlib` is where the packages are installed, either `.Library.site[1]` or `.Library[1]`, as discussed above.
 
 ### Debugging the configure step
 
