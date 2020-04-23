@@ -34,13 +34,13 @@ For each package, specified with -e, -s or -i, `build.sh`:
 1. Writes the version to the `DESCRIPTION` file for the package
 1. Runs `autoreconf` to generate `configure` from `configure.ac`.
 1. Does `R CMD build` to create the package source tar.gz file
-1. Does `R CMD INSTALL` to compile the source and install it to a location described below.
+1. Does `R CMD INSTALL -l $rlib` to compile the source and install the package to `$rlib`. See below.
 1. With `-c`, runs `R CMD check` on the source tar file, which compiles it (again) and runs the complete suite of R checks and tests, including the `unitTests`.
 1. With `-t`, runs the `unitTests`, via the `runTests("packagename")` function.
 
 ### Package Installation
 
-On Linux, `build.sh` installs the binary packages to the first site library, which is specified by `R_LIBS_SITE` in `$(R RHOME)/etc/Renviron`:
+On Linux, the value of the `$rlib` shell variable in `build.sh` is the first site library, as specified by `R_LIBS_SITE` in `$(R RHOME)/etc/Renviron`:
 
     grep SITE $(R RHOME)/etc/Renviron
 
@@ -48,11 +48,11 @@ and is typically:
 
     /usr/local/lib/R/site-library
 
-On macOS, the packages are installed to the main R library, `$(R RHOME)/library`, which is typically
+On macOS, `$rlib` is the main R library, `$(R RHOME)/library`, which is typically
 
     /Library/Frameworks/R.framework/Resources/library
 
-In R, the libraries are contained in the following variables:
+Within R, the libraries are contained in the following variables:
 
     .Library.site[1]
     .Library[1]
