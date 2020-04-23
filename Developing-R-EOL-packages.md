@@ -48,7 +48,7 @@ and is typically:
 
     /usr/local/lib/R/site-library
 
-On macOS, `$rlib` is the main R library, `$(R RHOME)/library`, which is typically
+On macOS, `$rlib` is the main R library, `$(R RHOME)/library`, which on a default installation, is:
 
     /Library/Frameworks/R.framework/Resources/library
 
