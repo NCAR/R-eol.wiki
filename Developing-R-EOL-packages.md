@@ -14,7 +14,7 @@ A git clone of R-eol will have the following layout:
     * `src`: C and C++ source code
     * `man`: help file documentation
     * `tests`: all .R files in this directory are run by `R CMD check`. For these packages there is only the file `doRUnit.R`, which uses the RUnit package to run tests in `inst/unitTests/runTests.R`.
-    * `inst`: all files in this directory are installed with the package.
+    * `inst`: the contents of this directory are installed with the package.
       * `include`: C/C++ header files for linking from other packages, as specified by the `LinkingTo` parameter in a package `DESCRIPTION` file.
       * `unitTests`: all files of the form `runit*.R` in this directory are run by  `inst/unitTests/runTests.R`.
           * `data`: data files used in RUnit tests
