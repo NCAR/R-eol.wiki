@@ -40,7 +40,7 @@ For each package, specified with -e, -s or -i, `build.sh`:
 
 ### Package Installation
 
-On Linux, the value of the `$rlib` shell variable in `build.sh` is the first site library, as specified by `R_LIBS_SITE` in `$(R RHOME)/etc/Renviron`:
+On Linux, the value of the `$rlib` shell variable in `build.sh` is the first site library, the value of `.Library.site[1]` in R, which is set from `R_LIBS_SITE` in `$(R RHOME)/etc/Renviron`:
 
     grep SITE $(R RHOME)/etc/Renviron
 
@@ -48,14 +48,9 @@ and is typically:
 
     /usr/local/lib/R/site-library
 
-On macOS, `$rlib` is the main R library, `$(R RHOME)/library`, which on a default installation, is:
+On macOS, `$rlib` is the main R library, `$(R RHOME)/library` or `.Library[1]` within R. On a default installation, it is:
 
     /Library/Frameworks/R.framework/Resources/library
-
-Within R, the libraries are contained in the following variables:
-
-    .Library.site[1]
-    .Library[1]
 
 The package installation directory must exist and you must have write permission.
 
