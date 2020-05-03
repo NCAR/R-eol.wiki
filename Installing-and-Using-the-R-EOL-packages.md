@@ -23,7 +23,7 @@ If you want the packages to be available to all users on RedHat or Debian, creat
 
 ### macOS
 
-On Macs, things will be easier if the installation of R and R packages is done from an admin user account.
+On Macs, things will be easier if the installation of R and R packages is done from an account with administrator privileges.
 
 Install R, from https://cran.r-project.org/bin/macosx/. If you plan to use the pre-built R-eol binary packages, install the version of R shown in the path to the PACKAGES file at [macOS binary packages](../../R-eol/wiki#binary-packages-for-macos).
 
