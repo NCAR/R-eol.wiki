@@ -1,5 +1,7 @@
 ## Install/Update R 
 
+To avoid permission problems, the installation of R and the software development environment on Macs should be done from an account with administrator privileges.
+
 Install or update to the latest version of R, from https://cran.r-project.org/bin/macosx/.
 
 ## Install/Update Xcode
