@@ -38,7 +38,7 @@ For each package, specified with -e, -s or -i, `build.sh`:
 1. With `-c`, runs `R CMD check` on the source tar file, which compiles it (again) and runs the complete suite of R checks and tests, including the `unitTests`.
 1. With `-t`, runs the `unitTests`, via the `runTests("packagename")` function.
 
-### Package Installation
+### Package Installation Directory
 
 On Linux, the value of the `$rlib` shell variable in `build.sh` is the first site library, the value of `.Library.site[1]` in R, which is set from `R_LIBS_SITE` in `$(R RHOME)/etc/Renviron`:
 
