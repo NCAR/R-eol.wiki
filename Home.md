@@ -25,6 +25,7 @@ http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 Currently an automated build of macOS binary packages is not working. Instead, these packages are manually updated, most likely after a significant commit to git.
 
 #### R 4.0
+MacOS binary packages, for R version 4.0, are listed at:
 http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES
 
 #### R 3.6
