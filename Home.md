@@ -19,21 +19,23 @@ Due to security restrictions, a browser cannot list the contents of the EOL R re
 ### Current Source Packages
 Source packages are automatically generated after a commit to the master branch on the github repository, after about an hour.
 
-http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
+* http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 ### Binary Packages for macOS
 
 Currently an automated build of macOS binary packages is not working. Instead, these packages are manually updated, most likely after a significant commit to git.
 
 #### R 4.0
 MacOS binary packages, for R version 4.0, are listed at:
-http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES
+
+These have been tested on Catalina, 10.15.
 
 #### R 3.6
 These packages, labeled El Capitan, 10.11, work on macOS versions through Catalina, 10.15, with R 3.6. 
-http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
+* http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
 
 ### Binary Packages for Windows
 Very much out-of-date, but could be updated if there is demand.
 
-http://archive.eol.ucar.edu/software/R/bin/windows/contrib/3.2.3/PACKAGES
+* http://archive.eol.ucar.edu/software/R/bin/windows/contrib/3.2.3/PACKAGES
 
