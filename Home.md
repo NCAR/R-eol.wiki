@@ -25,10 +25,9 @@ Source packages are automatically generated after a commit to the master branch 
 Currently an automated build of macOS binary packages is not working. Instead, these packages are manually updated, most likely after a significant commit to git.
 
 #### R 4.0
-MacOS binary packages, for R version 4.0, are listed at:
-* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES
+MacOS binary packages, for R version 4.0, have been tested on Catalina, 10.15.
 
-These have been tested on Catalina, 10.15.
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES
 
 #### R 3.6
 These packages, labeled El Capitan, 10.11, work on macOS versions through Catalina, 10.15, with R 3.6. 
