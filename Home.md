@@ -2,6 +2,7 @@
 
 * Introduction: https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf
 * Installation: https://cran.r-project.org/doc/manuals/r-release/R-admin.pdf
+* FAQ: https://cran.r-project.org/doc/manuals/r-release/R-FAQ.pdf
 
 ## EOL R Packages
 
