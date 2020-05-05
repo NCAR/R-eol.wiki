@@ -1,16 +1,19 @@
+## General R Documentation
+
+* Introduction: https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf
+* Installation: https://cran.r-project.org/doc/manuals/r-release/R-admin.pdf
+
+## EOL R Packages
+
 This git repository contains code for the R packages **eolts**, **eolsonde**, and **isfs**. These packages are developed and used for data analysis at the [Earth Observing Laboratory](https://www.eol.ucar.edu/) of the [National Center for Atmospheric Research](https://ncar.ucar.edu/).
 
 * eolts: Support for reading, writing, manipulating and plotting time series.
 * eolsonde: Support for reading, writing, manipulating and plotting soundings.
 * isfs: Manipulations and derivations of meteorological quantities. Used by the NCAR EOL [Integrated Surface Flux System (ISFS)](https://www.eol.ucar.edu/node/152).
 
-## Getting Started in R
-
-See https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf
-
 ## EOL R Repository
 
-These packages are available on the EOL R repository, `https://archive.eol.ucar.edu/software/R`. Source versions of the packages are available for Linux and Mac, and binary version for Macs.
+The packages are available on the EOL R repository, `https://archive.eol.ucar.edu/software/R`. Source versions of the packages are available for Linux and Mac, and binary version for Macs.
 
 To download and install these packages, use the **install.packages()** function in R, as described in [Installing and Using the R-eol packages](Installing-and-Using-the-R-EOL-packages).
 
