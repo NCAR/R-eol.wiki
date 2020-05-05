@@ -85,6 +85,7 @@ The dataset name, _noqc_instrument_ in this example, matches the value of the gl
     library(isfs)
     # display top help page. html pages are much better than plain text
     options(help_type="html")
+    ? eolts
     ? isfs
     # search for your datasets
     ds = find_datasets("/mydata/VERTEX","netcdf")
