@@ -3,7 +3,7 @@ Documentation on R package development can be found at:
 
 * https://www.r-project.org/
 * building packages: https://cran.r-project.org/doc/manuals/r-release/R-exts.pdf
-* C/C++ interface (advanced): https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
+* C/C++ interface: https://cran.r-project.org/doc/manuals/r-release/R-ints.pdf
 
 ## Source Directory Structure
 A git clone of R-eol will have the following layout:
