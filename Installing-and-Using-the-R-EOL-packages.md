@@ -44,7 +44,7 @@ If you plan to run R on macOS and display on a Unix system, you should also inst
 
 ## Installing EOL R packages
 
-Install the **eolts**, **eolsonde** and **isfs** R packages, from the EOL R repository, `https://archive.eol.ucar.edu/software/R`.  This can be done as shown below, from the command-line, from the R application on Macs or with RStudio.
+The **eolts**, **eolsonde** and **isfs** packages are on the EOL R repository, `https://archive.eol.ucar.edu/software/R`.  They can be installed, as shown below, from the command-line, from the R application on Macs or with RStudio.
 
 ### Build and Install source packages on Linux or Mac
 
