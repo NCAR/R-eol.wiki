@@ -71,7 +71,8 @@ The unit tests consist of all functions with names starting with `test`, in file
 
 In addition to using the `-c` or `-t` options to `build.sh`, the tests can also be run interactively from R:
 
-    runTests("eolts")      # or "isfs" or "eolsonde"
+    library("eolts")      # or "isfs" or "eolsonde"
+    runTests("eolts")
     tests <- runTestSuite(testSuite)
     
 For an installed package, the `runit*.R` files are found in the `unitTests` directory, at `$rlib/*/unitTests`, where `$rlib` is where the packages are installed, either `.Library.site[1]` or `.Library[1]`, as discussed above.
