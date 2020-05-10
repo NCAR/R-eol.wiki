@@ -69,7 +69,7 @@ When your modifications are satisfactory, commit them to the master branch on gi
 
 The unit tests consist of all functions with names starting with `test`, in files of the form `runit*.R`, in the directories `packages/*/inst/unitTests` where `*` is the package name: eolts, isfs or eolsonde.
 
-In addition to using the `-c` or `-t` options to `build.sh`, the tests can also be run interactively from an installed package:
+In addition to using the `-c` or `-t` options to `build.sh`, the tests can also be run interactively:
 
     runTests("eolts")      # or "isfs" or "eolsonde"
     tests <- runTestSuite(testSuite)
