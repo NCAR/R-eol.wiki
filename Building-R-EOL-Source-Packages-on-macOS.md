@@ -6,7 +6,7 @@ Install or update to the latest version of R, from https://cran.r-project.org/bi
 
 ## Install/Update Xcode
 
-Xcode contains the C and C++ development environment for Mac.  It is available from the "App Store..." under the main Apple menu.
+Xcode contains the C and C++ development environment for Mac.  It is available from the main Apple menu, under "App Store...".
 
 ## Software Development Packages
 
