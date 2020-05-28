@@ -25,13 +25,19 @@ If you want the packages to be available to all users on RedHat or Debian, creat
 
 On Macs, things will be easier if the installation of R and R packages is done from an account with administrator privileges.
 
+#### Binary vs Source on Mac
+
+In general for Macs, binary as well as source versions of R packages are available. The binary packages do not require compiling C/C++ code, and therefore do not require that you install a software development environment on the Mac.  With the R-eol packages some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system. 
+
+If you want to make changes to the R-eol packages, and build and test them on a Mac, then you will need a software development environment.  Also, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac on the EOL R repository may lag behind the source versions as changes are made.
+
+See [Building-R-EOL-source-packages-on-macOS](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
+
+#### Installing
+
 Install R, from https://cran.r-project.org/bin/macosx/. If you plan to use the pre-built R-eol binary packages, install the version of R shown in the path to the PACKAGES file at [macOS binary packages](../../R-eol/wiki#binary-packages-for-macos).
 
-The binary packages don't require C++ compilation. Some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system.
-
-However, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac may lag behind the source versions as changes are made.
-
-On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version, you can install the binary.  If not, you will have to build them from source. See [Building-R-EOL-source-packages-on-macOS](Building-R-EOL-Source-Packages-on-macOS) for instructions on installing the C/C++ development environment.
+On a Mac, the **install.packages** function will check the versions of the most recent binary and source packages on the EOL repository.  If the source version is more recent than the binary, you will be asked which one you want to install. If you don't need a bleeding-edge feature of the source version, you can install the binary.
 
 #### Optional XQuartz on macOS
 
