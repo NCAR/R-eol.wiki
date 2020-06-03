@@ -34,7 +34,7 @@ MacOS binary packages, for R version 4.0, have been tested on Catalina, 10.15.
 * http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES
 
 #### R 3.6
-These packages, labeled El Capitan, 10.11, work on macOS versions through Catalina, 10.15, with R 3.6. 
+These packages, labeled El Capitan, 10.11, work on macOS versions through Catalina, 10.15, with R 3.6. They have fallen behind the current source version, since the release of R 4.0. To use the most recent binary packages, upgrade to R 4.0 on macOS.
 * http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
 
 ### Binary Packages for Windows
