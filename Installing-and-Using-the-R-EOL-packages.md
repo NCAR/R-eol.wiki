@@ -82,6 +82,11 @@ To update CRAN packages:
     R --vanilla
     update.packages(repos="http://cran.us.r-project.org",ask=FALSE)
 
+If you have updated to a new major version of R, add checkBuilt=TRUE to rebuild all packages for the new version:
+
+    R --vanilla
+    update.packages(repos="http://cran.us.r-project.org",ask=FALSE,checkBuilt=TRUE)
+
 To update the R-eol packages:
 
     R --vanilla
