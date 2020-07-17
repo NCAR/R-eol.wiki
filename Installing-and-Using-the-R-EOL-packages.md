@@ -87,7 +87,7 @@ If you have updated to a new major version of R, add checkBuilt=TRUE to rebuild 
     R --vanilla
     update.packages(repos="http://cran.us.r-project.org",ask=FALSE,checkBuilt=TRUE)
 
-To update the R-eol packages:
+To update the R-eol packages (add a checkBuilt=TRUE option if it is a new major version of R):
 
     R --vanilla
     update.packages(repos="https://archive.eol.ucar.edu/software/R")
