@@ -77,7 +77,12 @@ In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Up
 
 # Updating
 
-To update the R-eol packages on your system:
+To update CRAN packages:
+
+    R --vanilla
+    update.packages(repos="http://cran.us.r-project.org",ask=FALSE)
+
+To update the R-eol packages:
 
     R --vanilla
     update.packages(repos="https://archive.eol.ucar.edu/software/R")
