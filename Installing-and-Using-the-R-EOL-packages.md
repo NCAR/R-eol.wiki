@@ -27,7 +27,7 @@ On Macs, things will be easier if the installation of R and R packages is done f
 
 #### Binary vs Source on Mac
 
-In general for Macs, binary as well as source versions of R packages are available. The binary packages do not require compiling C/C++ code, and therefore do not require that you install a software development environment on the Mac.  With the R-eol packages some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system. 
+For Macs, binary as well as source versions of R packages are available. The binary packages do not require compiling C/C++ code, and therefore do not require that you install a software development environment on the Mac.  With the R-eol packages some care has been taken to link them to static versions of software development libraries, such as the NetCDF library, so that users should not need other associated development packages, such as NetCDF, on their system. 
 
 If you want to make changes to the R-eol packages, and build and test them on a Mac, then you will need a software development environment.  Also, automated builds of binary packages for Macs is not currently working, and so the binary versions for Mac on the EOL R repository may lag behind the source versions as changes are made.
 
