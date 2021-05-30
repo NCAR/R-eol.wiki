@@ -38,7 +38,7 @@ These packages, labeled El Capitan, 10.11, work on macOS versions through Catali
 * http://archive.eol.ucar.edu/software/R/bin/macosx/el-capitan/contrib/3.6/PACKAGES
 
 ### Binary Packages for Windows
-Very much out-of-date, but could be updated if there is demand.
+Windows binary packages have been built, thanks to https://win-builder.r-project.org/, and are available on the EOL R repository for R 4.1.0:
 
 * http://archive.eol.ucar.edu/software/R/bin/windows/contrib/4.1.0/PACKAGES
 
