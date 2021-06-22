@@ -23,7 +23,7 @@ If you want the packages to be available to all users on RedHat or Debian, creat
 
 ### macOS
 
-On Macs, things will be easier if the installation of R and R packages is done from an account with administrator privileges.
+On Macs, the installation of R and R packages may be less prone to permission errors if it is done from an account with administrator privileges.
 
 #### Binary vs Source on Mac
 
