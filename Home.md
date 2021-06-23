@@ -28,6 +28,11 @@ Source packages are automatically generated after a commit to the master branch 
 
 Currently an automated build of macOS binary packages is not working. Instead, these packages are manually updated, most likely after a significant commit to git.
 
+#### R 4.1
+MacOS binary packages, for R version 4.1, have been tested on Big Sur, 11.4.
+
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.1/PACKAGES
+
 #### R 4.0
 MacOS binary packages, for R version 4.0, have been tested on Catalina, 10.15.
 
