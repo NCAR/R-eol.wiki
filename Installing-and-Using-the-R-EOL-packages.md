@@ -122,6 +122,10 @@ The dataset name, _noqc_instrument_ in this example, matches the value of the gl
     # exit R
     q()
 
+## Rprofile.site
+
+On EOL systems, an **Rprofile.site** file has been installed to $RHOME/etc (/usr/lib64/R/etc) to setup the environment for ISFS users. This file is in the git repository under the top-level etc directory.
+
 # Geoid Models for GeographicLib and eolsonde
 
 The eolsonde package uses the GeographicLib software to compute altitudes above the geoid.
