@@ -54,9 +54,10 @@ The **eolts**, **eolsonde** and **isfs** packages are on the EOL R repository, `
 
 ### Build and Install source packages on Linux or Mac
 
-    R --vanilla
+    R --vanilla << EOD
     options(repos=c("http://cran.us.r-project.org","https://archive.eol.ucar.edu/software/R"))
     install.packages(c("eolts","eolsonde","isfs"))
+    EOD
 
 On a multi-user server system, install the packages for all users, in the site library:
 
@@ -66,7 +67,10 @@ On a multi-user server system, install the packages for all users, in the site l
 
 To force a binary install on a Mac, add a type="binary" option to **install.packages**:
 
+    R --vanilla << EOD
+    options(repos=c("http://cran.us.r-project.org","https://archive.eol.ucar.edu/software/R"))
     install.packages(c("eolts","eolsonde","isfs"), type="binary")
+    EOD
 
 ### Mac R App
 
