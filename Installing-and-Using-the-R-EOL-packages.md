@@ -82,22 +82,18 @@ In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Up
 
 # Updating
 
-To update CRAN packages:
+To update CRAN and R-eol packages:
 
     R --vanilla << EOD
     update.packages(repos="http://cran.us.r-project.org",ask=FALSE)
+    update.packages(repos="https://archive.eol.ucar.edu/software/R")
     EOD
 
 If you have updated to a new major version of R, add checkBuilt=TRUE to rebuild all packages for the new version:
 
     R --vanilla << EOD
-    update.packages(repos="http://cran.us.r-project.org",ask=FALSE,checkBuilt=TRUE)
-    EOD
-
-To update the R-eol packages (add a checkBuilt=TRUE option if it is a new major version of R):
-
-    R --vanilla << EOD
-    update.packages(repos="https://archive.eol.ucar.edu/software/R")
+    update.packages(repos="http://cran.us.r-project.org",ask=FALSE, checkBuilt=TRUE)
+    update.packages(repos="https://archive.eol.ucar.edu/software/R", checkBuilt=TRUE)
     EOD
 
 # Using isfs R package
