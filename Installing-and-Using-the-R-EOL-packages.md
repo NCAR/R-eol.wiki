@@ -59,7 +59,7 @@ The **eolts**, **eolsonde** and **isfs** packages are on the EOL R repository, `
     install.packages(c("eolts","eolsonde","isfs"))
     EOD
 
-On a multi-user server system, install the packages for all users, in the site library:
+On a multi-user server system, add a **lib** argument to install the packages for all users, in the site library:
 
     install.packages(c("eolts","eolsonde","isfs"), lib=.Library.site[1])
 
