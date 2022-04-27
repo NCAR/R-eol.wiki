@@ -44,9 +44,10 @@ On a Mac, the **install.packages** function will check the versions of the most 
 If you plan to run R on macOS and display on a Unix system, you should also install XQuartz, which provides the X.Org X Window System for macOS, supporting the **x11** and **tcltk** graphics devices in R.  XQuartz can be downloaded from **https://www.xquartz.org/**, and as recommended on the R download page: "Always re-install XQuartz when upgrading your macOS to a new major version."  
 
 ## Install Other R Packages Used by R-eol
-    R --vanilla
+    R --vanilla << EOD
     options(repos=c("http://cran.us.r-project.org"))
     install.packages(c("splusTimeDate","gWidgets2","splusTimeSeries", "quantreg", "maps", "Rcpp", "RUnit"))
+    EOD
 
 ## Installing EOL R packages
 
@@ -83,18 +84,21 @@ In Rstudio, use the **Tools** -> **Install Packages**, or **Check for Package Up
 
 To update CRAN packages:
 
-    R --vanilla
+    R --vanilla << EOD
     update.packages(repos="http://cran.us.r-project.org",ask=FALSE)
+    EOD
 
 If you have updated to a new major version of R, add checkBuilt=TRUE to rebuild all packages for the new version:
 
-    R --vanilla
+    R --vanilla << EOD
     update.packages(repos="http://cran.us.r-project.org",ask=FALSE,checkBuilt=TRUE)
+    EOD
 
 To update the R-eol packages (add a checkBuilt=TRUE option if it is a new major version of R):
 
-    R --vanilla
+    R --vanilla << EOD
     update.packages(repos="https://archive.eol.ucar.edu/software/R")
+    EOD
 
 # Using isfs R package
         
