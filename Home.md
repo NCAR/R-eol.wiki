@@ -34,11 +34,11 @@ These binary packages are manually updated after a significant commit to git, or
 
 #### R 4.1
 
-* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.1/PACKAGES. Tested on Big Sur 11.4, Monterey 12.0: 
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.1/PACKAGES. Tested on Big Sur 11.4, Monterey 12.0
 
 #### R 4.0
 
-* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES. Tested on Catalina 10.15: 
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES. Tested on Catalina 10.15
 
 ### Binary Packages for Windows
 Windows binary packages have been built at https://win-builder.r-project.org/, and are available on the EOL R repository for R 4.0 and 4.1:
