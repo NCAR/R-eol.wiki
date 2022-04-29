@@ -26,22 +26,19 @@ Source packages are automatically generated after a commit to the master branch 
 * http://archive.eol.ucar.edu/software/R/src/contrib/PACKAGES
 ### Binary Packages for macOS
 
-Currently an automated build of macOS binary packages is not working. Instead, these packages are manually updated, most likely after a significant commit to git.
+These binary packages are manually updated after a significant commit to git, or release of a new R version:
 
 #### R 4.2
-MacOS binary packages, for R version 4.2, have been built on Monterey, 12.3.1.
 
-* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.2/PACKAGES
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.2/PACKAGES.  Tested on Monterey, 12.3.1
 
 #### R 4.1
-MacOS binary packages, for R version 4.1, have been tested on Big Sur, 11.4 and Monterey, 12.0
 
-* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.1/PACKAGES
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.1/PACKAGES. Tested on Big Sur 11.4, Monterey 12.0: 
 
 #### R 4.0
-MacOS binary packages, for R version 4.0, have been tested on Catalina, 10.15.
 
-* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES
+* http://archive.eol.ucar.edu/software/R/bin/macosx/contrib/4.0/PACKAGES. Tested on Catalina 10.15: 
 
 ### Binary Packages for Windows
 Windows binary packages have been built at https://win-builder.r-project.org/, and are available on the EOL R repository for R 4.0 and 4.1:
