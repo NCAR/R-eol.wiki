@@ -9,12 +9,12 @@ On Linux systems, installing R packages requires compiling C and C++ code from s
 On RedHat systems use yum, or dnf, to install R and development packages:
 
     sudo yum groupinstall "Development Tools"
-    sudo yum install R netcdf-devel udunits2-devel fftw-devel GeographicLib-devel
+    sudo yum install autoconf automake R netcdf-devel udunits2-devel fftw-devel GeographicLib-devel
 
 On Debian:
 
     sudo apt-get update
-    sudo apt-get install build-essential R netcdf-dev udunits2-dev fftw-dev GeographicLib-dev
+    sudo apt-get install build-essential autoconf automake R netcdf-dev udunits2-dev fftw-dev GeographicLib-dev
 
 If you want the packages to be available to all users on RedHat or Debian, create the site library directory and make it writable by your $USER (or group):
 
